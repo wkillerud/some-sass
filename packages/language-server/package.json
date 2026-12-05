@@ -58,7 +58,7 @@
   "devDependencies": {
     "@somesass/language-services": "2.3.10",
     "@vitest/coverage-v8": "4.1.12",
-    "es-toolkit": "1.53.1",
+    "es-toolkit": "1.53.2",
     "merge-options": "3.0.4",
     "path-browserify": "1.0.1",
     "process": "0.11.10",
@@ -68,8 +68,8 @@
     "util": "0.12.5",
     "vitest": "4.1.12",
     "vscode-languageserver": "9.0.1",
-    "vscode-languageserver-textdocument": "1.0.12",
-    "vscode-languageserver-types": "3.17.5",
-    "vscode-uri": "3.1.0"
+    "vscode-languageserver-textdocument": "1.0.16",
+    "vscode-languageserver-types": "3.18.6",
+    "vscode-uri": "3.2.0"
   }
 }

@@ -18,6 +18,7 @@
     "dev": "echo Watching workspace for changes... && nx watch --all -- nx run \\$NX_PROJECT_NAME:build",
     "lint": "eslint \"**/*.ts\" --cache",
     "lint-staged": "lint-staged",
+    "typecheck": "nx run-many -t clean",
     "package": "nx package some-sass",
     "release:dryrun": "nx release --dry-run",
     "release": "nx release --skip-publish",

@@ -38,7 +38,6 @@
 		"test": "vitest",
 		"coverage": "vitest run --coverage",
 		"lint": "eslint src/**/*.ts",
-		"preupdate-data": "npm install @vscode/web-custom-data -D",
 		"update-data": "node ./build/generateData.js"
 	}
 }

@@ -1,3 +1,11 @@
+## 2.2.11 (2026-12-08)
+
+### 🩹 Fixes
+
+- update vscode/web-custom-data to v0.6.4
+- correct the range for some cases with nested identifiers
+- backport of missing line from microsoft/vscode-css-languageservers#421
+
 ## 2.2.10 (2026-11-02)
 
 This was a version bump only for @somesass/vscode-css-languageservice to align it with other projects, there were no code changes.

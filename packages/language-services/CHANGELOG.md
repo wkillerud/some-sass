@@ -1,3 +1,9 @@
+## 2.3.11 (2026-12-08)
+
+### 🧱 Updated Dependencies
+
+- Updated @somesass/vscode-css-languageservice to 2.2.11
+
 ## 2.3.10 (2026-11-02)
 
 ### 🩹 Fixes

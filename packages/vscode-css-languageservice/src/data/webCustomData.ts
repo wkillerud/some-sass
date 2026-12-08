@@ -72,16 +72,7 @@ export const cssData: CSSDataV1 = {
 					name: "last baseline",
 				},
 				{
-					name: "space-around",
-				},
-				{
-					name: "space-between",
-				},
-				{
 					name: "space-evenly",
-				},
-				{
-					name: "stretch",
 				},
 				{
 					name: "safe",
@@ -91,7 +82,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "normal | <baseline-position> | <content-distribution> | <overflow-position>? <content-position>",
-			relevance: 68,
+			relevance: 71,
 			references: [
 				{
 					name: "MDN Reference",
@@ -157,9 +148,6 @@ export const cssData: CSSDataV1 = {
 					name: "last baseline",
 				},
 				{
-					name: "stretch",
-				},
-				{
 					name: "safe",
 				},
 				{
@@ -167,7 +155,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "normal | stretch | <baseline-position> | [ <overflow-position>? <self-position> ] | anchor-center",
-			relevance: 89,
+			relevance: 91,
 			references: [
 				{
 					name: "MDN Reference",
@@ -276,7 +264,7 @@ export const cssData: CSSDataV1 = {
 			],
 			syntax:
 				"normal | stretch | <baseline-position> | <overflow-position>? [ <self-position> | left | right ] | legacy | legacy && [ left | right | center ] | anchor-center",
-			relevance: 57,
+			relevance: 60,
 			references: [
 				{
 					name: "MDN Reference",
@@ -389,7 +377,7 @@ export const cssData: CSSDataV1 = {
 			],
 			syntax:
 				"auto | normal | stretch | <baseline-position> | <overflow-position>? [ <self-position> | left | right ] | anchor-center",
-			relevance: 57,
+			relevance: 63,
 			references: [
 				{
 					name: "MDN Reference",
@@ -465,9 +453,6 @@ export const cssData: CSSDataV1 = {
 						"If the cross size property of the flex item computes to auto, and neither of the cross-axis margins are auto, the flex item is stretched.",
 				},
 				{
-					name: "baseline",
-				},
-				{
 					name: "first baseline",
 				},
 				{
@@ -481,7 +466,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "auto | normal | stretch | <baseline-position> | <overflow-position>? <self-position> | anchor-center",
-			relevance: 75,
+			relevance: 79,
 			references: [
 				{
 					name: "MDN Reference",
@@ -501,7 +486,7 @@ export const cssData: CSSDataV1 = {
 			browsers: ["E79", "FF27", "FFA27", "S9.1", "SM9.3", "C37", "CA37", "O24"],
 			values: [],
 			syntax: "initial | inherit | unset | revert | revert-layer",
-			relevance: 56,
+			relevance: 59,
 			references: [
 				{
 					name: "MDN Reference",
@@ -628,7 +613,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "<single-animation>#",
-			relevance: 84,
+			relevance: 86,
 			references: [
 				{
 					name: "MDN Reference",
@@ -647,7 +632,7 @@ export const cssData: CSSDataV1 = {
 			name: "animation-delay",
 			browsers: ["E12", "FF16", "FFA16", "S9", "SM9", "C43", "CA43", "IE10", "O30"],
 			syntax: "<time>#",
-			relevance: 67,
+			relevance: 69,
 			references: [
 				{
 					name: "MDN Reference",
@@ -730,7 +715,7 @@ export const cssData: CSSDataV1 = {
 			name: "animation-duration",
 			browsers: ["E12", "FF16", "FFA16", "S9", "SM9", "C43", "CA43", "IE10", "O30"],
 			syntax: "[ auto | <time [0s,∞]> ]#",
-			relevance: 72,
+			relevance: 75,
 			references: [
 				{
 					name: "MDN Reference",
@@ -794,7 +779,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "<single-animation-fill-mode>#",
-			relevance: 65,
+			relevance: 66,
 			references: [
 				{
 					name: "MDN Reference",
@@ -825,7 +810,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "<single-animation-iteration-count>#",
-			relevance: 65,
+			relevance: 67,
 			references: [
 				{
 					name: "MDN Reference",
@@ -857,7 +842,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "[ none | <keyframes-name> ]#",
-			relevance: 71,
+			relevance: 73,
 			references: [
 				{
 					name: "MDN Reference",
@@ -899,7 +884,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "<single-animation-play-state>#",
-			relevance: 56,
+			relevance: 59,
 			references: [
 				{
 					name: "MDN Reference",
@@ -918,7 +903,7 @@ export const cssData: CSSDataV1 = {
 			name: "animation-timing-function",
 			browsers: ["E12", "FF16", "FFA16", "S9", "SM9", "C43", "CA43", "IE10", "O30"],
 			syntax: "<easing-function>#",
-			relevance: 73,
+			relevance: 75,
 			references: [
 				{
 					name: "MDN Reference",
@@ -959,7 +944,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "visible | hidden",
-			relevance: 60,
+			relevance: 63,
 			references: [
 				{
 					name: "MDN Reference",
@@ -1045,11 +1030,9 @@ export const cssData: CSSDataV1 = {
 			values: [
 				{
 					name: "fixed",
-					browsers: ["E12", "FF2", "FFA4", "S15.4", "SM15.4", "C1", "CA18", "IE9", "O10.5"],
+					browsers: ["E12", "FF2", "FFA4", "S15.4", "C1", "CA18", "IE9", "O10.5"],
 					baseline: {
-						status: "high",
-						baseline_low_date: "2022-03-14",
-						baseline_high_date: "2024-09-14",
+						status: "false",
 					},
 					description:
 						"The background is fixed with regard to the viewport. In paged media where there is no viewport, a 'fixed' background is fixed with respect to the page box and therefore replicated on every page.",
@@ -1192,7 +1175,7 @@ export const cssData: CSSDataV1 = {
 			name: "background-clip",
 			browsers: ["E12", "FF4", "FFA4", "S5", "SM5", "C1", "CA18", "IE9", "O10.5"],
 			syntax: "<bg-clip>#",
-			relevance: 70,
+			relevance: 84,
 			references: [
 				{
 					name: "MDN Reference",
@@ -1242,7 +1225,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "<bg-image>#",
-			relevance: 88,
+			relevance: 89,
 			references: [
 				{
 					name: "MDN Reference",
@@ -1318,7 +1301,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "[ center | [ [ left | right | x-start | x-end ]? <length-percentage>? ]! ]#",
-			relevance: 57,
+			relevance: 59,
 			references: [
 				{
 					name: "MDN Reference",
@@ -1376,7 +1359,7 @@ export const cssData: CSSDataV1 = {
 			browsers: ["E12", "FF1", "FFA4", "S1", "SM1", "C1", "CA18", "IE4", "O3.5"],
 			values: [],
 			syntax: "<repeat-style>#",
-			relevance: 86,
+			relevance: 85,
 			references: [
 				{
 					name: "MDN Reference",
@@ -1468,7 +1451,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "<'width'>",
-			relevance: 55,
+			relevance: 60,
 			references: [
 				{
 					name: "MDN Reference",
@@ -1487,7 +1470,7 @@ export const cssData: CSSDataV1 = {
 			name: "border",
 			browsers: ["E12", "FF1", "FFA4", "S1", "SM1", "C1", "CA18", "IE4", "O3.5"],
 			syntax: "<line-width> || <line-style> || <color>",
-			relevance: 95,
+			relevance: 94,
 			references: [
 				{
 					name: "MDN Reference",
@@ -1505,8 +1488,8 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "border-block-end",
 			browsers: ["E79", "FF41", "FFA41", "S12.1", "SM12.2", "C69", "CA69", "O56"],
-			syntax: "<'border-top-width'> || <'border-top-style'> || <color>",
-			relevance: 53,
+			syntax: "<'border-top'>",
+			relevance: 56,
 			references: [
 				{
 					name: "MDN Reference",
@@ -1525,8 +1508,8 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "border-block-start",
 			browsers: ["E79", "FF41", "FFA41", "S12.1", "SM12.2", "C69", "CA69", "O56"],
-			syntax: "<'border-top-width'> || <'border-top-style'> || <color>",
-			relevance: 53,
+			syntax: "<'border-top'>",
+			relevance: 56,
 			references: [
 				{
 					name: "MDN Reference",
@@ -1546,7 +1529,7 @@ export const cssData: CSSDataV1 = {
 			name: "border-block-end-color",
 			browsers: ["E79", "FF41", "FFA41", "S12.1", "SM12.2", "C69", "CA69", "O56"],
 			syntax: "<'border-top-color'>",
-			relevance: 50,
+			relevance: 54,
 			references: [
 				{
 					name: "MDN Reference",
@@ -1566,7 +1549,7 @@ export const cssData: CSSDataV1 = {
 			name: "border-block-start-color",
 			browsers: ["E79", "FF41", "FFA41", "S12.1", "SM12.2", "C69", "CA69", "O56"],
 			syntax: "<'border-top-color'>",
-			relevance: 50,
+			relevance: 51,
 			references: [
 				{
 					name: "MDN Reference",
@@ -1586,7 +1569,7 @@ export const cssData: CSSDataV1 = {
 			name: "border-block-end-style",
 			browsers: ["E79", "FF41", "FFA41", "S12.1", "SM12.2", "C69", "CA69", "O56"],
 			syntax: "<'border-top-style'>",
-			relevance: 50,
+			relevance: 51,
 			references: [
 				{
 					name: "MDN Reference",
@@ -1606,7 +1589,7 @@ export const cssData: CSSDataV1 = {
 			name: "border-block-start-style",
 			browsers: ["E79", "FF41", "FFA41", "S12.1", "SM12.2", "C69", "CA69", "O56"],
 			syntax: "<'border-top-style'>",
-			relevance: 50,
+			relevance: 51,
 			references: [
 				{
 					name: "MDN Reference",
@@ -1626,7 +1609,7 @@ export const cssData: CSSDataV1 = {
 			name: "border-block-end-width",
 			browsers: ["E79", "FF41", "FFA41", "S12.1", "SM12.2", "C69", "CA69", "O56"],
 			syntax: "<'border-top-width'>",
-			relevance: 51,
+			relevance: 52,
 			references: [
 				{
 					name: "MDN Reference",
@@ -1646,7 +1629,7 @@ export const cssData: CSSDataV1 = {
 			name: "border-block-start-width",
 			browsers: ["E79", "FF41", "FFA41", "S12.1", "SM12.2", "C69", "CA69", "O56"],
 			syntax: "<'border-top-width'>",
-			relevance: 51,
+			relevance: 52,
 			references: [
 				{
 					name: "MDN Reference",
@@ -1666,7 +1649,7 @@ export const cssData: CSSDataV1 = {
 			name: "border-bottom",
 			browsers: ["E12", "FF1", "FFA4", "S1", "SM1", "C1", "CA18", "IE4", "O3.5"],
 			syntax: "<line-width> || <line-style> || <color>",
-			relevance: 87,
+			relevance: 86,
 			references: [
 				{
 					name: "MDN Reference",
@@ -1685,7 +1668,7 @@ export const cssData: CSSDataV1 = {
 			name: "border-bottom-color",
 			browsers: ["E12", "FF1", "FFA4", "S1", "SM1", "C1", "CA18", "IE4", "O3.5"],
 			syntax: "<'border-top-color'>",
-			relevance: 70,
+			relevance: 73,
 			references: [
 				{
 					name: "MDN Reference",
@@ -1704,7 +1687,7 @@ export const cssData: CSSDataV1 = {
 			name: "border-bottom-left-radius",
 			browsers: ["E12", "FF4", "FFA4", "S5", "SM4.2", "C4", "CA18", "IE9", "O10.5"],
 			syntax: "<length-percentage [0,∞]>{1,2}",
-			relevance: 75,
+			relevance: 76,
 			references: [
 				{
 					name: "MDN Reference",
@@ -1723,7 +1706,7 @@ export const cssData: CSSDataV1 = {
 			name: "border-bottom-right-radius",
 			browsers: ["E12", "FF4", "FFA4", "S5", "SM4.2", "C4", "CA18", "IE9", "O10.5"],
 			syntax: "<length-percentage [0,∞]>{1,2}",
-			relevance: 75,
+			relevance: 76,
 			references: [
 				{
 					name: "MDN Reference",
@@ -1742,7 +1725,7 @@ export const cssData: CSSDataV1 = {
 			name: "border-bottom-style",
 			browsers: ["E12", "FF1", "FFA4", "S1", "SM1", "C1", "CA18", "IE5.5", "O9.2"],
 			syntax: "<line-style>",
-			relevance: 58,
+			relevance: 61,
 			references: [
 				{
 					name: "MDN Reference",
@@ -1761,7 +1744,7 @@ export const cssData: CSSDataV1 = {
 			name: "border-bottom-width",
 			browsers: ["E12", "FF1", "FFA4", "S1", "SM1", "C1", "CA18", "IE4", "O3.5"],
 			syntax: "<line-width>",
-			relevance: 64,
+			relevance: 70,
 			references: [
 				{
 					name: "MDN Reference",
@@ -1933,7 +1916,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "border-image-outset",
 			browsers: ["E12", "FF15", "FFA15", "S6", "SM6", "C15", "CA18", "IE11", "O15"],
-			syntax: "[ <length [0,∞]> | <number [0,∞]> ]{1,4}  ",
+			syntax: "[ <length [0,∞]> | <number [0,∞]> ]{1,4}",
 			relevance: 50,
 			references: [
 				{
@@ -2023,8 +2006,8 @@ export const cssData: CSSDataV1 = {
 					description: "Causes the middle part of the border-image to be preserved.",
 				},
 			],
-			syntax: "[ <number [0,∞]> | <percentage [0,∞]> ]{1,4}  && fill?",
-			relevance: 50,
+			syntax: "[ <number [0,∞]> | <percentage [0,∞]> ]{1,4} && fill?",
+			relevance: 51,
 			references: [
 				{
 					name: "MDN Reference",
@@ -2056,7 +2039,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "none | <image>",
-			relevance: 50,
+			relevance: 51,
 			references: [
 				{
 					name: "MDN Reference",
@@ -2089,7 +2072,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "[ <length-percentage [0,∞]> | <number [0,∞]> | auto ]{1,4}",
-			relevance: 50,
+			relevance: 51,
 			references: [
 				{
 					name: "MDN Reference",
@@ -2108,8 +2091,8 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "border-inline-end",
 			browsers: ["E79", "FF41", "FFA41", "S12.1", "SM12.2", "C69", "CA69", "O56"],
-			syntax: "<'border-top-width'> || <'border-top-style'> || <color>",
-			relevance: 54,
+			syntax: "<'border-top'>",
+			relevance: 56,
 			references: [
 				{
 					name: "MDN Reference",
@@ -2128,8 +2111,8 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "border-inline-start",
 			browsers: ["E79", "FF41", "FFA41", "S12.1", "SM12.2", "C69", "CA69", "O56"],
-			syntax: "<'border-top-width'> || <'border-top-style'> || <color>",
-			relevance: 54,
+			syntax: "<'border-top'>",
+			relevance: 56,
 			references: [
 				{
 					name: "MDN Reference",
@@ -2169,7 +2152,7 @@ export const cssData: CSSDataV1 = {
 			name: "border-inline-start-color",
 			browsers: ["E79", "FF41", "FFA41", "S12.1", "SM12.2", "C69", "CA69", "O56"],
 			syntax: "<'border-top-color'>",
-			relevance: 51,
+			relevance: 52,
 			references: [
 				{
 					name: "MDN Reference",
@@ -2189,7 +2172,7 @@ export const cssData: CSSDataV1 = {
 			name: "border-inline-end-style",
 			browsers: ["E79", "FF41", "FFA41", "S12.1", "SM12.2", "C69", "CA69", "O56"],
 			syntax: "<'border-top-style'>",
-			relevance: 50,
+			relevance: 51,
 			references: [
 				{
 					name: "MDN Reference",
@@ -2209,7 +2192,7 @@ export const cssData: CSSDataV1 = {
 			name: "border-inline-start-style",
 			browsers: ["E79", "FF41", "FFA41", "S12.1", "SM12.2", "C69", "CA69", "O56"],
 			syntax: "<'border-top-style'>",
-			relevance: 50,
+			relevance: 51,
 			references: [
 				{
 					name: "MDN Reference",
@@ -2229,7 +2212,7 @@ export const cssData: CSSDataV1 = {
 			name: "border-inline-end-width",
 			browsers: ["E79", "FF41", "FFA41", "S12.1", "SM12.2", "C69", "CA69", "O56"],
 			syntax: "<'border-top-width'>",
-			relevance: 52,
+			relevance: 54,
 			references: [
 				{
 					name: "MDN Reference",
@@ -2249,7 +2232,7 @@ export const cssData: CSSDataV1 = {
 			name: "border-inline-start-width",
 			browsers: ["E79", "FF41", "FFA41", "S12.1", "SM12.2", "C69", "CA69", "O56"],
 			syntax: "<'border-top-width'>",
-			relevance: 52,
+			relevance: 54,
 			references: [
 				{
 					name: "MDN Reference",
@@ -2269,7 +2252,7 @@ export const cssData: CSSDataV1 = {
 			name: "border-left",
 			browsers: ["E12", "FF1", "FFA4", "S1", "SM1", "C1", "CA18", "IE4", "O3.5"],
 			syntax: "<line-width> || <line-style> || <color>",
-			relevance: 80,
+			relevance: 81,
 			references: [
 				{
 					name: "MDN Reference",
@@ -2288,7 +2271,7 @@ export const cssData: CSSDataV1 = {
 			name: "border-left-color",
 			browsers: ["E12", "FF1", "FFA4", "S1", "SM1", "C1", "CA18", "IE4", "O3.5"],
 			syntax: "<color>",
-			relevance: 66,
+			relevance: 68,
 			references: [
 				{
 					name: "MDN Reference",
@@ -2307,7 +2290,7 @@ export const cssData: CSSDataV1 = {
 			name: "border-left-style",
 			browsers: ["E12", "FF1", "FFA14", "S1", "SM1", "C1", "CA18", "IE5.5", "O9.2"],
 			syntax: "<line-style>",
-			relevance: 53,
+			relevance: 55,
 			references: [
 				{
 					name: "MDN Reference",
@@ -2326,7 +2309,7 @@ export const cssData: CSSDataV1 = {
 			name: "border-left-width",
 			browsers: ["E12", "FF1", "FFA4", "S1", "SM1", "C1", "CA18", "IE4", "O3.5"],
 			syntax: "<line-width>",
-			relevance: 64,
+			relevance: 65,
 			references: [
 				{
 					name: "MDN Reference",
@@ -2362,7 +2345,7 @@ export const cssData: CSSDataV1 = {
 		},
 		{
 			name: "border-right",
-			browsers: ["E12", "FF1", "FFA14", "S1", "SM1", "C1", "CA18", "IE5.5", "O9.2"],
+			browsers: ["E12", "FF1", "FFA4", "S1", "SM1", "C1", "CA18", "IE5.5", "O9.2"],
 			syntax: "<line-width> || <line-style> || <color>",
 			relevance: 79,
 			references: [
@@ -2383,7 +2366,7 @@ export const cssData: CSSDataV1 = {
 			name: "border-right-color",
 			browsers: ["E12", "FF1", "FFA4", "S1", "SM1", "C1", "CA18", "IE4", "O3.5"],
 			syntax: "<color>",
-			relevance: 66,
+			relevance: 67,
 			references: [
 				{
 					name: "MDN Reference",
@@ -2402,7 +2385,7 @@ export const cssData: CSSDataV1 = {
 			name: "border-right-style",
 			browsers: ["E12", "FF1", "FFA14", "S1", "SM1", "C1", "CA18", "IE5.5", "O9.2"],
 			syntax: "<line-style>",
-			relevance: 53,
+			relevance: 55,
 			references: [
 				{
 					name: "MDN Reference",
@@ -2421,7 +2404,7 @@ export const cssData: CSSDataV1 = {
 			name: "border-right-width",
 			browsers: ["E12", "FF1", "FFA4", "S1", "SM1", "C1", "CA18", "IE4", "O3.5"],
 			syntax: "<line-width>",
-			relevance: 63,
+			relevance: 65,
 			references: [
 				{
 					name: "MDN Reference",
@@ -2440,7 +2423,7 @@ export const cssData: CSSDataV1 = {
 			name: "border-spacing",
 			browsers: ["E12", "FF1", "FFA4", "S1", "SM1", "C1", "CA18", "IE8", "O4"],
 			syntax: "<length>{1,2}",
-			relevance: 65,
+			relevance: 64,
 			references: [
 				{
 					name: "MDN Reference",
@@ -2461,7 +2444,7 @@ export const cssData: CSSDataV1 = {
 			browsers: ["E12", "FF1", "FFA4", "S1", "SM1", "C1", "CA18", "IE4", "O3.5"],
 			values: [],
 			syntax: "<line-style>{1,4}",
-			relevance: 80,
+			relevance: 81,
 			references: [
 				{
 					name: "MDN Reference",
@@ -2499,7 +2482,7 @@ export const cssData: CSSDataV1 = {
 			name: "border-top-color",
 			browsers: ["E12", "FF1", "FFA4", "S1", "SM1", "C1", "CA18", "IE4", "O3.5"],
 			syntax: "<color>",
-			relevance: 70,
+			relevance: 73,
 			references: [
 				{
 					name: "MDN Reference",
@@ -2556,7 +2539,7 @@ export const cssData: CSSDataV1 = {
 			name: "border-top-style",
 			browsers: ["E12", "FF1", "FFA4", "S1", "SM1", "C1", "CA18", "IE5.5", "O9.2"],
 			syntax: "<line-style>",
-			relevance: 56,
+			relevance: 59,
 			references: [
 				{
 					name: "MDN Reference",
@@ -2575,7 +2558,7 @@ export const cssData: CSSDataV1 = {
 			name: "border-top-width",
 			browsers: ["E12", "FF1", "FFA4", "S1", "SM1", "C1", "CA18", "IE4", "O3.5"],
 			syntax: "<line-width>",
-			relevance: 64,
+			relevance: 68,
 			references: [
 				{
 					name: "MDN Reference",
@@ -2595,7 +2578,7 @@ export const cssData: CSSDataV1 = {
 			browsers: ["E12", "FF1", "FFA4", "S1", "SM3", "C1", "CA18", "IE4", "O3.5"],
 			values: [],
 			syntax: "<line-width>{1,4}",
-			relevance: 82,
+			relevance: 84,
 			references: [
 				{
 					name: "MDN Reference",
@@ -2628,7 +2611,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "auto | <length-percentage> | <anchor()> | <anchor-size()>",
-			relevance: 90,
+			relevance: 91,
 			references: [
 				{
 					name: "MDN Reference",
@@ -2669,7 +2652,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "slice | clone",
-			relevance: 51,
+			relevance: 54,
 			references: [
 				{
 					name: "MDN Reference",
@@ -2710,7 +2693,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "none | <shadow>#",
-			relevance: 90,
+			relevance: 91,
 			references: [
 				{
 					name: "MDN Reference",
@@ -2754,7 +2737,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "content-box | border-box",
-			relevance: 92,
+			relevance: 93,
 			references: [
 				{
 					name: "MDN Reference",
@@ -3023,7 +3006,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "auto | avoid | avoid-page | avoid-column | avoid-region",
-			relevance: 51,
+			relevance: 52,
 			references: [
 				{
 					name: "MDN Reference",
@@ -3096,7 +3079,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "auto | <color>",
-			relevance: 57,
+			relevance: 60,
 			references: [
 				{
 					name: "MDN Reference",
@@ -3160,7 +3143,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "none | left | right | both | inline-start | inline-end",
-			relevance: 80,
+			relevance: 79,
 			references: [
 				{
 					name: "MDN Reference",
@@ -3195,7 +3178,7 @@ export const cssData: CSSDataV1 = {
 			],
 			status: "obsolete",
 			syntax: "<shape> | auto",
-			relevance: 25,
+			relevance: 28,
 			references: [
 				{
 					name: "MDN Reference",
@@ -3223,7 +3206,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "<clip-source> | [ <basic-shape> || <geometry-box> ] | none",
-			relevance: 70,
+			relevance: 74,
 			references: [
 				{
 					name: "MDN Reference",
@@ -3287,7 +3270,7 @@ export const cssData: CSSDataV1 = {
 			name: "color",
 			browsers: ["E12", "FF1", "FFA4", "S1", "SM1", "C1", "CA18", "IE3", "O3.5"],
 			syntax: "<color>",
-			relevance: 94,
+			relevance: 95,
 			references: [
 				{
 					name: "MDN Reference",
@@ -3442,7 +3425,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "normal | <length-percentage>",
-			relevance: 66,
+			relevance: 70,
 			references: [
 				{
 					name: "MDN Reference",
@@ -3462,7 +3445,7 @@ export const cssData: CSSDataV1 = {
 			name: "column-rule",
 			browsers: ["E12", "FF52", "FFA52", "S9", "SM9", "C50", "CA50", "IE10", "O11.1"],
 			syntax: "<'column-rule-width'> || <'column-rule-style'> || <'column-rule-color'>",
-			relevance: 51,
+			relevance: 50,
 			references: [
 				{
 					name: "MDN Reference",
@@ -3500,7 +3483,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "column-rule-style",
 			browsers: ["E12", "FF52", "FFA52", "S9", "SM9", "C50", "CA50", "IE10", "O11.1"],
-			syntax: "<'border-style'>",
+			syntax: "<line-style>",
 			relevance: 50,
 			references: [
 				{
@@ -3519,7 +3502,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "column-rule-width",
 			browsers: ["E12", "FF52", "FFA52", "S9", "SM9", "C50", "CA50", "IE10", "O11.1"],
-			syntax: "<'border-width'>",
+			syntax: "<line-width>",
 			relevance: 50,
 			references: [
 				{
@@ -3550,7 +3533,7 @@ export const cssData: CSSDataV1 = {
 					description: "The width depends on the values of other properties.",
 				},
 			],
-			syntax: "<'column-width'> || <'column-count'>",
+			syntax: "[ <'column-width'> || <'column-count'> ] [ / <'column-height'> ]?",
 			relevance: 51,
 			references: [
 				{
@@ -3623,7 +3606,7 @@ export const cssData: CSSDataV1 = {
 					description: "The width depends on the values of other properties.",
 				},
 			],
-			syntax: "<length> | auto",
+			syntax: "auto | <length [0,∞]>",
 			relevance: 51,
 			references: [
 				{
@@ -3716,7 +3699,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "none | strict | content | [ [ size || inline-size ] || layout || style || paint ]",
-			relevance: 59,
+			relevance: 63,
 			references: [
 				{
 					name: "MDN Reference",
@@ -4208,7 +4191,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "[ [ <url> [ <x> <y> ]? , ]* <cursor-predefined> ]",
-			relevance: 91,
+			relevance: 92,
 			references: [
 				{
 					name: "MDN Reference",
@@ -4249,7 +4232,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "ltr | rtl",
-			relevance: 72,
+			relevance: 74,
 			references: [
 				{
 					name: "MDN Reference",
@@ -4523,11 +4506,11 @@ export const cssData: CSSDataV1 = {
 				},
 				{
 					name: "table-caption",
-					browsers: ["E15", "FF1", "FFA4", "S4", "SM3.2", "C1", "CA18", "O15"],
+					browsers: ["E12", "FF1", "FFA4", "S4", "SM3.2", "C1", "CA18", "O15"],
 					baseline: {
 						status: "high",
-						baseline_low_date: "2017-04-05",
-						baseline_high_date: "2019-10-05",
+						baseline_low_date: "2015-07-29",
+						baseline_high_date: "2018-01-29",
 					},
 				},
 				{
@@ -4729,7 +4712,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "<paint>",
-			relevance: 82,
+			relevance: 84,
 			references: [
 				{
 					name: "MDN Reference",
@@ -4748,7 +4731,7 @@ export const cssData: CSSDataV1 = {
 			name: "fill-opacity",
 			browsers: ["E15", "FF1", "FFA4", "S4", "SM3.2", "C1", "CA18", "O15"],
 			syntax: "<'opacity'>",
-			relevance: 55,
+			relevance: 58,
 			references: [
 				{
 					name: "MDN Reference",
@@ -4791,7 +4774,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "nonzero | evenodd",
-			relevance: 51,
+			relevance: 54,
 			references: [
 				{
 					name: "MDN Reference",
@@ -4868,7 +4851,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "none | <filter-value-list>",
-			relevance: 75,
+			relevance: 79,
 			references: [
 				{
 					name: "MDN Reference",
@@ -4920,7 +4903,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "none | [ <'flex-grow'> <'flex-shrink'>? || <'flex-basis'> ]",
-			relevance: 84,
+			relevance: 86,
 			references: [
 				{
 					name: "MDN Reference",
@@ -4962,7 +4945,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "content | <'width'>",
-			relevance: 71,
+			relevance: 72,
 			references: [
 				{
 					name: "MDN Reference",
@@ -5025,7 +5008,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "row | row-reverse | column | column-reverse",
-			relevance: 87,
+			relevance: 88,
 			references: [
 				{
 					name: "MDN Reference",
@@ -5119,7 +5102,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "<'flex-direction'> || <'flex-wrap'>",
-			relevance: 65,
+			relevance: 67,
 			references: [
 				{
 					name: "MDN Reference",
@@ -5138,7 +5121,7 @@ export const cssData: CSSDataV1 = {
 			name: "flex-grow",
 			browsers: ["E12", "FF20", "FFA20", "S9", "SM9", "C29", "CA29", "IE11", "O12.1"],
 			syntax: "<number>",
-			relevance: 79,
+			relevance: 80,
 			references: [
 				{
 					name: "MDN Reference",
@@ -5157,7 +5140,7 @@ export const cssData: CSSDataV1 = {
 			name: "flex-shrink",
 			browsers: ["E12", "FF20", "FFA20", "S9", "SM9", "C29", "CA29", "IE10", "O12.1"],
 			syntax: "<number>",
-			relevance: 79,
+			relevance: 82,
 			references: [
 				{
 					name: "MDN Reference",
@@ -5207,8 +5190,8 @@ export const cssData: CSSDataV1 = {
 					description: "Same as 'wrap', except the cross-start and cross-end directions are swapped.",
 				},
 			],
-			syntax: "nowrap | wrap | wrap-reverse",
-			relevance: 84,
+			syntax: "nowrap | [ wrap | wrap-reverse ] || balance",
+			relevance: 85,
 			references: [
 				{
 					name: "MDN Reference",
@@ -5232,8 +5215,9 @@ export const cssData: CSSDataV1 = {
 					name: "inline-end",
 					browsers: ["E118", "FF55", "FFA55", "S15", "SM15", "C118", "CA118", "O104"],
 					baseline: {
-						status: "low",
+						status: "high",
 						baseline_low_date: "2023-10-13",
+						baseline_high_date: "2026-04-13",
 					},
 					description:
 						"A keyword indicating that the element must float on the end side of its containing block. That is the right side with ltr scripts, and the left side with rtl scripts.",
@@ -5242,8 +5226,9 @@ export const cssData: CSSDataV1 = {
 					name: "inline-start",
 					browsers: ["E118", "FF55", "FFA55", "S15", "SM15", "C118", "CA118", "O104"],
 					baseline: {
-						status: "low",
+						status: "high",
 						baseline_low_date: "2023-10-13",
+						baseline_high_date: "2026-04-13",
 					},
 					description:
 						"A keyword indicating that the element must float on the start side of its containing block. That is the left side with ltr scripts, and the right side with rtl scripts.",
@@ -5282,7 +5267,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "left | right | none | inline-start | inline-end",
-			relevance: 87,
+			relevance: 85,
 			references: [
 				{
 					name: "MDN Reference",
@@ -5495,7 +5480,7 @@ export const cssData: CSSDataV1 = {
 			],
 			syntax:
 				"[ [ <'font-style'> || <font-variant-css2> || <'font-weight'> || <font-width-css3> ]? <'font-size'> [ / <'line-height'> ]? <'font-family'># ] | <system-family-name>",
-			relevance: 82,
+			relevance: 84,
 			references: [
 				{
 					name: "MDN Reference",
@@ -5602,7 +5587,7 @@ export const cssData: CSSDataV1 = {
 			],
 			atRule: "@font-palette-values",
 			syntax: "<family-name>#",
-			relevance: 93,
+			relevance: 94,
 			references: [
 				{
 					name: "MDN Reference",
@@ -6117,7 +6102,7 @@ export const cssData: CSSDataV1 = {
 			],
 			atRule: "@font-face",
 			syntax: "normal | <feature-tag-value>#",
-			relevance: 60,
+			relevance: 65,
 			references: [
 				{
 					name: "MDN Reference",
@@ -6169,7 +6154,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "auto | normal | none",
-			relevance: 50,
+			relevance: 51,
 			references: [
 				{
 					name: "MDN Reference",
@@ -6187,11 +6172,11 @@ export const cssData: CSSDataV1 = {
 		},
 		{
 			name: "font-language-override",
-			browsers: ["FF34", "FFA34"],
+			browsers: ["E143", "FF34", "FFA34", "C143", "CA143", "O127"],
 			values: [
 				{
 					name: "normal",
-					browsers: ["FF4", "FFA4"],
+					browsers: ["E143", "FF4", "FFA4", "C143", "CA143", "O127"],
 					baseline: {
 						status: "false",
 					},
@@ -6278,7 +6263,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "none | [ ex-height | cap-height | ch-width | ic-width | ic-height ]? [ from-font | <number> ]",
-			relevance: 50,
+			relevance: 51,
 			references: [
 				{
 					name: "MDN Reference",
@@ -6301,28 +6286,36 @@ export const cssData: CSSDataV1 = {
 					name: "condensed",
 					browsers: ["E12", "FF9", "FFA9", "S11", "SM11", "C60", "CA60", "O47"],
 					baseline: {
-						status: "false",
+						status: "high",
+						baseline_low_date: "2017-09-19",
+						baseline_high_date: "2020-03-19",
 					},
 				},
 				{
 					name: "expanded",
 					browsers: ["E12", "FF9", "FFA9", "S11", "SM11", "C60", "CA60", "O47"],
 					baseline: {
-						status: "false",
+						status: "high",
+						baseline_low_date: "2017-09-19",
+						baseline_high_date: "2020-03-19",
 					},
 				},
 				{
 					name: "extra-condensed",
 					browsers: ["E12", "FF9", "FFA9", "S11", "SM11", "C60", "CA60", "O47"],
 					baseline: {
-						status: "false",
+						status: "high",
+						baseline_low_date: "2017-09-19",
+						baseline_high_date: "2020-03-19",
 					},
 				},
 				{
 					name: "extra-expanded",
 					browsers: ["E12", "FF9", "FFA9", "S11", "SM11", "C60", "CA60", "O47"],
 					baseline: {
-						status: "false",
+						status: "high",
+						baseline_low_date: "2017-09-19",
+						baseline_high_date: "2020-03-19",
 					},
 				},
 				{
@@ -6334,35 +6327,45 @@ export const cssData: CSSDataV1 = {
 					name: "normal",
 					browsers: ["E12", "FF9", "FFA9", "S11", "SM11", "C60", "CA60", "O47"],
 					baseline: {
-						status: "false",
+						status: "high",
+						baseline_low_date: "2017-09-19",
+						baseline_high_date: "2020-03-19",
 					},
 				},
 				{
 					name: "semi-condensed",
 					browsers: ["E12", "FF9", "FFA9", "S11", "SM11", "C60", "CA60", "O47"],
 					baseline: {
-						status: "false",
+						status: "high",
+						baseline_low_date: "2017-09-19",
+						baseline_high_date: "2020-03-19",
 					},
 				},
 				{
 					name: "semi-expanded",
 					browsers: ["E12", "FF9", "FFA9", "S11", "SM11", "C60", "CA60", "O47"],
 					baseline: {
-						status: "false",
+						status: "high",
+						baseline_low_date: "2017-09-19",
+						baseline_high_date: "2020-03-19",
 					},
 				},
 				{
 					name: "ultra-condensed",
 					browsers: ["E12", "FF9", "FFA9", "S11", "SM11", "C60", "CA60", "O47"],
 					baseline: {
-						status: "false",
+						status: "high",
+						baseline_low_date: "2017-09-19",
+						baseline_high_date: "2020-03-19",
 					},
 				},
 				{
 					name: "ultra-expanded",
 					browsers: ["E12", "FF9", "FFA9", "S11", "SM11", "C60", "CA60", "O47"],
 					baseline: {
-						status: "false",
+						status: "high",
+						baseline_low_date: "2017-09-19",
+						baseline_high_date: "2020-03-19",
 					},
 				},
 				{
@@ -6374,7 +6377,7 @@ export const cssData: CSSDataV1 = {
 			atRule: "@font-face",
 			status: "obsolete",
 			syntax: "<font-stretch-absolute>{1,2}",
-			relevance: 12,
+			relevance: 16,
 			references: [
 				{
 					name: "MDN Reference",
@@ -6382,7 +6385,9 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			baseline: {
-				status: "false",
+				status: "high",
+				baseline_low_date: "2017-09-19",
+				baseline_high_date: "2020-03-19",
 			},
 			description: "Selects a normal, condensed, or expanded face from a font family.",
 			restrictions: ["enum"],
@@ -6424,7 +6429,7 @@ export const cssData: CSSDataV1 = {
 			],
 			atRule: "@font-face",
 			syntax: "normal | italic | oblique <angle>{0,2}",
-			relevance: 89,
+			relevance: 90,
 			references: [
 				{
 					name: "MDN Reference",
@@ -6476,7 +6481,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "none | [ weight || style || small-caps || position]",
-			relevance: 50,
+			relevance: 51,
 			references: [
 				{
 					name: "MDN Reference",
@@ -6514,7 +6519,7 @@ export const cssData: CSSDataV1 = {
 			],
 			syntax:
 				"normal | none | [ <common-lig-values> || <discretionary-lig-values> || <historical-lig-values> || <contextual-alt-values> || stylistic( <feature-value-name> ) || historical-forms || styleset( <feature-value-name># ) || character-variant( <feature-value-name># ) || swash( <feature-value-name> ) || ornaments( <feature-value-name> ) || annotation( <feature-value-name> ) || [ small-caps | all-small-caps | petite-caps | all-petite-caps | unicase | titling-caps ] || <numeric-figure-values> || <numeric-spacing-values> || <numeric-fraction-values> || ordinal || slashed-zero || <east-asian-variant-values> || <east-asian-width-values> || ruby ]",
-			relevance: 63,
+			relevance: 65,
 			references: [
 				{
 					name: "MDN Reference",
@@ -6925,7 +6930,7 @@ export const cssData: CSSDataV1 = {
 			],
 			syntax:
 				"normal | none | [ <common-lig-values> || <discretionary-lig-values> || <historical-lig-values> || <contextual-alt-values> ]",
-			relevance: 52,
+			relevance: 54,
 			references: [
 				{
 					name: "MDN Reference",
@@ -7038,7 +7043,7 @@ export const cssData: CSSDataV1 = {
 			],
 			syntax:
 				"normal | [ <numeric-figure-values> || <numeric-spacing-values> || <numeric-fraction-values> || ordinal || slashed-zero ]",
-			relevance: 52,
+			relevance: 55,
 			references: [
 				{
 					name: "MDN Reference",
@@ -7055,19 +7060,21 @@ export const cssData: CSSDataV1 = {
 		},
 		{
 			name: "font-variant-position",
-			browsers: ["FF34", "FFA34", "S9.1", "SM9.3"],
+			browsers: ["E117", "FF34", "FFA34", "S9.1", "SM9.3", "C117", "CA117", "O103"],
 			values: [
 				{
 					name: "normal",
-					browsers: ["FF34", "FFA34", "S9.1", "SM9.3"],
+					browsers: ["E117", "FF34", "FFA34", "S9.1", "SM9.3", "C117", "CA117", "O103"],
 					baseline: {
-						status: "false",
+						status: "high",
+						baseline_low_date: "2023-09-15",
+						baseline_high_date: "2026-03-15",
 					},
 					description: "None of the features are enabled.",
 				},
 				{
 					name: "sub",
-					browsers: ["FF34", "FFA34", "S9.1", "SM9.3"],
+					browsers: ["FF34", "FFA34", "O103"],
 					baseline: {
 						status: "false",
 					},
@@ -7075,7 +7082,7 @@ export const cssData: CSSDataV1 = {
 				},
 				{
 					name: "super",
-					browsers: ["FF34", "FFA34", "S9.1", "SM9.3"],
+					browsers: ["FF34", "FFA34", "O103"],
 					baseline: {
 						status: "false",
 					},
@@ -7091,7 +7098,9 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			baseline: {
-				status: "false",
+				status: "high",
+				baseline_low_date: "2023-09-15",
+				baseline_high_date: "2026-03-15",
 			},
 			description: "Specifies the vertical position",
 			restrictions: ["enum"],
@@ -7179,7 +7188,7 @@ export const cssData: CSSDataV1 = {
 			],
 			atRule: "@font-face",
 			syntax: "<font-weight-absolute>{1,2}",
-			relevance: 93,
+			relevance: 94,
 			references: [
 				{
 					name: "MDN Reference",
@@ -7239,7 +7248,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "<grid-line> [ / <grid-line> ]{0,3}",
-			relevance: 60,
+			relevance: 63,
 			references: [
 				{
 					name: "MDN Reference",
@@ -7317,7 +7326,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "<track-size>+",
-			relevance: 53,
+			relevance: 54,
 			references: [
 				{
 					name: "MDN Reference",
@@ -7371,7 +7380,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "[ row | column ] || dense",
-			relevance: 56,
+			relevance: 59,
 			references: [
 				{
 					name: "MDN Reference",
@@ -7428,7 +7437,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "<track-size>+",
-			relevance: 54,
+			relevance: 58,
 			references: [
 				{
 					name: "MDN Reference",
@@ -7465,7 +7474,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "<grid-line> [ / <grid-line> ]?",
-			relevance: 62,
+			relevance: 65,
 			references: [
 				{
 					name: "MDN Reference",
@@ -7549,7 +7558,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "<grid-line>",
-			relevance: 53,
+			relevance: 54,
 			references: [
 				{
 					name: "MDN Reference",
@@ -7597,7 +7606,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "<grid-line> [ / <grid-line> ]?",
-			relevance: 58,
+			relevance: 60,
 			references: [
 				{
 					name: "MDN Reference",
@@ -7681,7 +7690,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "<grid-line>",
-			relevance: 54,
+			relevance: 55,
 			references: [
 				{
 					name: "MDN Reference",
@@ -7741,7 +7750,7 @@ export const cssData: CSSDataV1 = {
 			],
 			syntax:
 				"none | [ <'grid-template-rows'> / <'grid-template-columns'> ] | [ <line-names>? <string> <track-size>? <line-names>? ]+ [ / <explicit-track-list> ]?",
-			relevance: 51,
+			relevance: 55,
 			references: [
 				{
 					name: "MDN Reference",
@@ -7773,7 +7782,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "none | <string>+",
-			relevance: 57,
+			relevance: 60,
 			references: [
 				{
 					name: "MDN Reference",
@@ -7838,8 +7847,9 @@ export const cssData: CSSDataV1 = {
 					name: "subgrid",
 					browsers: ["E117", "FF71", "FFA79", "S16", "SM16", "C117", "CA117", "O103"],
 					baseline: {
-						status: "low",
+						status: "high",
 						baseline_low_date: "2023-09-15",
+						baseline_high_date: "2026-03-15",
 					},
 					description: "Indicates that the grid will align to its parent grid in that axis.",
 				},
@@ -7854,7 +7864,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "none | <track-list> | <auto-track-list> | subgrid <line-name-list>?",
-			relevance: 72,
+			relevance: 75,
 			references: [
 				{
 					name: "MDN Reference",
@@ -7918,8 +7928,9 @@ export const cssData: CSSDataV1 = {
 					name: "subgrid",
 					browsers: ["E117", "FF71", "FFA79", "S16", "SM16", "C117", "CA117", "O103"],
 					baseline: {
-						status: "low",
+						status: "high",
 						baseline_low_date: "2023-09-15",
+						baseline_high_date: "2026-03-15",
 					},
 					description: "Indicates that the grid will align to its parent grid in that axis.",
 				},
@@ -7934,7 +7945,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "none | <track-list> | <auto-track-list> | subgrid <line-name-list>?",
-			relevance: 62,
+			relevance: 67,
 			references: [
 				{
 					name: "MDN Reference",
@@ -7996,7 +8007,7 @@ export const cssData: CSSDataV1 = {
 			],
 			syntax:
 				"auto | <length-percentage [0,∞]> | min-content | max-content | fit-content | fit-content(<length-percentage [0,∞]>) | <calc-size()> | <anchor-size()>",
-			relevance: 95,
+			relevance: 96,
 			references: [
 				{
 					name: "MDN Reference",
@@ -8051,7 +8062,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "none | manual | auto",
-			relevance: 55,
+			relevance: 59,
 			references: [
 				{
 					name: "MDN Reference",
@@ -8059,8 +8070,9 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			baseline: {
-				status: "low",
+				status: "high",
 				baseline_low_date: "2023-09-18",
+				baseline_high_date: "2026-03-18",
 			},
 			description: "Controls whether hyphenation is allowed to create more break opportunities within a line of text.",
 			restrictions: ["enum"],
@@ -8118,9 +8130,10 @@ export const cssData: CSSDataV1 = {
 				},
 				{
 					name: "crisp-edges",
-					browsers: ["FF65", "FFA65", "S7", "SM7", "O15"],
+					browsers: ["E148", "FF65", "FFA65", "S7", "SM7", "C148", "CA148", "O132"],
 					baseline: {
-						status: "false",
+						status: "low",
+						baseline_low_date: "2026-05-07",
 					},
 					description:
 						"The image must be scaled with an algorithm that preserves contrast and edges in the image, and which does not smooth colors or introduce blur to the image in the process.",
@@ -8226,7 +8239,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "<'width'>",
-			relevance: 55,
+			relevance: 60,
 			references: [
 				{
 					name: "MDN Reference",
@@ -8268,7 +8281,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "auto | isolate",
-			relevance: 56,
+			relevance: 62,
 			references: [
 				{
 					name: "MDN Reference",
@@ -8373,7 +8386,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "normal | <content-distribution> | <overflow-position>? [ <content-position> | left | right ]",
-			relevance: 89,
+			relevance: 90,
 			references: [
 				{
 					name: "MDN Reference",
@@ -8451,7 +8464,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "normal | <length>",
-			relevance: 83,
+			relevance: 85,
 			references: [
 				{
 					name: "MDN Reference",
@@ -8545,7 +8558,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "auto | loose | normal | strict | anywhere",
-			relevance: 52,
+			relevance: 53,
 			references: [
 				{
 					name: "MDN Reference",
@@ -8577,7 +8590,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "normal | <number> | <length> | <percentage>",
-			relevance: 92,
+			relevance: 93,
 			references: [
 				{
 					name: "MDN Reference",
@@ -8757,7 +8770,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "inside | outside",
-			relevance: 56,
+			relevance: 55,
 			references: [
 				{
 					name: "MDN Reference",
@@ -8933,7 +8946,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "<counter-style> | <string> | none",
-			relevance: 73,
+			relevance: 74,
 			references: [
 				{
 					name: "MDN Reference",
@@ -8994,7 +9007,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "<'margin-top'>",
-			relevance: 56,
+			relevance: 61,
 			references: [
 				{
 					name: "MDN Reference",
@@ -9025,7 +9038,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "<'margin-top'>",
-			relevance: 57,
+			relevance: 62,
 			references: [
 				{
 					name: "MDN Reference",
@@ -9087,7 +9100,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "<'margin-top'>",
-			relevance: 61,
+			relevance: 67,
 			references: [
 				{
 					name: "MDN Reference",
@@ -9118,7 +9131,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "<'margin-top'>",
-			relevance: 61,
+			relevance: 67,
 			references: [
 				{
 					name: "MDN Reference",
@@ -9382,7 +9395,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "<mask-reference>#",
-			relevance: 61,
+			relevance: 66,
 			references: [
 				{
 					name: "MDN Reference",
@@ -9424,7 +9437,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "<masking-mode>#",
-			relevance: 51,
+			relevance: 50,
 			references: [
 				{
 					name: "MDN Reference",
@@ -9442,7 +9455,7 @@ export const cssData: CSSDataV1 = {
 			name: "mask-origin",
 			browsers: ["E120", "FF53", "FFA53", "S15.4", "SM15.4", "C120", "CA120", "O106"],
 			syntax: "<coord-box>#",
-			relevance: 50,
+			relevance: 51,
 			references: [
 				{
 					name: "MDN Reference",
@@ -9460,7 +9473,7 @@ export const cssData: CSSDataV1 = {
 			name: "mask-position",
 			browsers: ["E120", "FF53", "FFA53", "S15.4", "SM15.4", "C120", "CA120", "O106"],
 			syntax: "<position>#",
-			relevance: 55,
+			relevance: 59,
 			references: [
 				{
 					name: "MDN Reference",
@@ -9478,7 +9491,7 @@ export const cssData: CSSDataV1 = {
 			name: "mask-repeat",
 			browsers: ["E120", "FF53", "FFA53", "S15.4", "SM15.4", "C120", "CA120", "O106"],
 			syntax: "<repeat-style>#",
-			relevance: 54,
+			relevance: 58,
 			references: [
 				{
 					name: "MDN Reference",
@@ -9513,7 +9526,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "<bg-size>#",
-			relevance: 55,
+			relevance: 58,
 			references: [
 				{
 					name: "MDN Reference",
@@ -9584,7 +9597,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "<'max-width'>",
-			relevance: 54,
+			relevance: 57,
 			references: [
 				{
 					name: "MDN Reference",
@@ -9647,7 +9660,7 @@ export const cssData: CSSDataV1 = {
 			],
 			syntax:
 				"none | <length-percentage [0,∞]> | min-content | max-content | fit-content | fit-content(<length-percentage [0,∞]>) | <calc-size()> | <anchor-size()>",
-			relevance: 86,
+			relevance: 87,
 			references: [
 				{
 					name: "MDN Reference",
@@ -9678,7 +9691,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "<'max-width'>",
-			relevance: 54,
+			relevance: 58,
 			references: [
 				{
 					name: "MDN Reference",
@@ -9759,7 +9772,7 @@ export const cssData: CSSDataV1 = {
 			name: "min-block-size",
 			browsers: ["E79", "FF41", "FFA41", "S12.1", "SM12.2", "C57", "CA57", "O44"],
 			syntax: "<'min-width'>",
-			relevance: 54,
+			relevance: 58,
 			references: [
 				{
 					name: "MDN Reference",
@@ -9821,7 +9834,7 @@ export const cssData: CSSDataV1 = {
 			],
 			syntax:
 				"auto | <length-percentage [0,∞]> | min-content | max-content | fit-content | fit-content(<length-percentage [0,∞]>) | <calc-size()> | <anchor-size()>",
-			relevance: 89,
+			relevance: 90,
 			references: [
 				{
 					name: "MDN Reference",
@@ -9840,7 +9853,7 @@ export const cssData: CSSDataV1 = {
 			name: "min-inline-size",
 			browsers: ["E79", "FF41", "FFA41", "S12.1", "SM12.2", "C57", "CA57", "O44"],
 			syntax: "<'min-width'>",
-			relevance: 54,
+			relevance: 59,
 			references: [
 				{
 					name: "MDN Reference",
@@ -9901,7 +9914,7 @@ export const cssData: CSSDataV1 = {
 			],
 			syntax:
 				"auto | <length-percentage [0,∞]> | min-content | max-content | fit-content | fit-content(<length-percentage [0,∞]>) | <calc-size()> | <anchor-size()>",
-			relevance: 88,
+			relevance: 89,
 			references: [
 				{
 					name: "MDN Reference",
@@ -10087,7 +10100,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "<blend-mode> | plus-darker | plus-lighter",
-			relevance: 55,
+			relevance: 57,
 			references: [
 				{
 					name: "MDN Reference",
@@ -13547,7 +13560,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "fill | contain | cover | none | scale-down",
-			relevance: 76,
+			relevance: 78,
 			references: [
 				{
 					name: "MDN Reference",
@@ -13567,7 +13580,7 @@ export const cssData: CSSDataV1 = {
 			name: "object-position",
 			browsers: ["E79", "FF36", "FFA36", "S10", "SM10", "C32", "CA32", "O19"],
 			syntax: "<position>",
-			relevance: 60,
+			relevance: 63,
 			references: [
 				{
 					name: "MDN Reference",
@@ -13686,7 +13699,7 @@ export const cssData: CSSDataV1 = {
 			name: "order",
 			browsers: ["E12", "FF20", "FFA20", "S9", "SM9", "C29", "CA29", "IE11", "O12.1"],
 			syntax: "<integer>",
-			relevance: 70,
+			relevance: 72,
 			references: [
 				{
 					name: "MDN Reference",
@@ -14000,7 +14013,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "<'outline-width'> || <'outline-style'> || <'outline-color'>",
-			relevance: 88,
+			relevance: 89,
 			references: [
 				{
 					name: "MDN Reference",
@@ -14026,7 +14039,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "auto | <color>",
-			relevance: 63,
+			relevance: 66,
 			references: [
 				{
 					name: "MDN Reference",
@@ -14045,7 +14058,7 @@ export const cssData: CSSDataV1 = {
 			name: "outline-offset",
 			browsers: ["E15", "FF1.5", "FFA4", "S1.2", "SM1", "C1", "CA18", "O9.5"],
 			syntax: "<length>",
-			relevance: 71,
+			relevance: 76,
 			references: [
 				{
 					name: "MDN Reference",
@@ -14076,7 +14089,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "auto | <outline-line-style>",
-			relevance: 61,
+			relevance: 63,
 			references: [
 				{
 					name: "MDN Reference",
@@ -14095,7 +14108,7 @@ export const cssData: CSSDataV1 = {
 			name: "outline-width",
 			browsers: ["E12", "FF1.5", "FFA4", "S1.2", "SM1", "C1", "CA18", "IE8", "O7"],
 			syntax: "<line-width>",
-			relevance: 64,
+			relevance: 66,
 			references: [
 				{
 					name: "MDN Reference",
@@ -14217,7 +14230,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "normal | break-word | anywhere",
-			relevance: 69,
+			relevance: 74,
 			references: [
 				{
 					name: "MDN Reference",
@@ -14282,7 +14295,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "visible | hidden | clip | scroll | auto",
-			relevance: 82,
+			relevance: 83,
 			references: [
 				{
 					name: "MDN Reference",
@@ -14346,7 +14359,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "visible | hidden | clip | scroll | auto",
-			relevance: 83,
+			relevance: 85,
 			references: [
 				{
 					name: "MDN Reference",
@@ -14416,7 +14429,7 @@ export const cssData: CSSDataV1 = {
 			name: "padding-block-end",
 			browsers: ["E79", "FF41", "FFA41", "S12.1", "SM12.2", "C69", "CA69", "O56"],
 			syntax: "<'padding-top'>",
-			relevance: 55,
+			relevance: 58,
 			references: [
 				{
 					name: "MDN Reference",
@@ -14436,7 +14449,7 @@ export const cssData: CSSDataV1 = {
 			name: "padding-block-start",
 			browsers: ["E79", "FF41", "FFA41", "S12.1", "SM12.2", "C69", "CA69", "O56"],
 			syntax: "<'padding-top'>",
-			relevance: 55,
+			relevance: 58,
 			references: [
 				{
 					name: "MDN Reference",
@@ -14456,7 +14469,7 @@ export const cssData: CSSDataV1 = {
 			name: "padding-inline-end",
 			browsers: ["E79", "FF41", "FFA41", "S12.1", "SM12.2", "C69", "CA69", "O56"],
 			syntax: "<'padding-top'>",
-			relevance: 59,
+			relevance: 63,
 			references: [
 				{
 					name: "MDN Reference",
@@ -14476,7 +14489,7 @@ export const cssData: CSSDataV1 = {
 			name: "padding-inline-start",
 			browsers: ["E79", "FF41", "FFA41", "S12.1", "SM12.2", "C69", "CA69", "O56"],
 			syntax: "<'padding-top'>",
-			relevance: 61,
+			relevance: 65,
 			references: [
 				{
 					name: "MDN Reference",
@@ -14756,7 +14769,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "normal | [ fill || stroke || markers ]",
-			relevance: 50,
+			relevance: 51,
 			references: [
 				{
 					name: "MDN Reference",
@@ -14787,7 +14800,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "none | <length>",
-			relevance: 55,
+			relevance: 54,
 			references: [
 				{
 					name: "MDN Reference",
@@ -14928,7 +14941,7 @@ export const cssData: CSSDataV1 = {
 			],
 			syntax:
 				"auto | none | visiblePainted | visibleFill | visibleStroke | visible | painted | fill | stroke | all | inherit",
-			relevance: 84,
+			relevance: 87,
 			references: [
 				{
 					name: "MDN Reference",
@@ -15134,7 +15147,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "none | both | horizontal | vertical | block | inline",
-			relevance: 66,
+			relevance: 69,
 			references: [
 				{
 					name: "MDN Reference",
@@ -15164,7 +15177,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "auto | <length-percentage> | <anchor()> | <anchor-size()>",
-			relevance: 91,
+			relevance: 92,
 			references: [
 				{
 					name: "MDN Reference",
@@ -15460,7 +15473,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "auto | smooth",
-			relevance: 60,
+			relevance: 62,
 			references: [
 				{
 					name: "MDN Reference",
@@ -15568,7 +15581,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "none | [ x | y | block | inline | both ] [ mandatory | proximity ]?",
-			relevance: 58,
+			relevance: 60,
 			references: [
 				{
 					name: "MDN Reference",
@@ -15819,7 +15832,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "<paint>",
-			relevance: 69,
+			relevance: 73,
 			references: [
 				{
 					name: "MDN Reference",
@@ -15850,7 +15863,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "none | <dasharray>",
-			relevance: 62,
+			relevance: 66,
 			references: [
 				{
 					name: "MDN Reference",
@@ -15869,7 +15882,7 @@ export const cssData: CSSDataV1 = {
 			name: "stroke-dashoffset",
 			browsers: ["E15", "FF1.5", "FFA4", "S4", "SM3.2", "C1", "CA18", "O15"],
 			syntax: "<length-percentage> | <number>",
-			relevance: 63,
+			relevance: 67,
 			references: [
 				{
 					name: "MDN Reference",
@@ -15922,7 +15935,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "butt | round | square",
-			relevance: 55,
+			relevance: 60,
 			references: [
 				{
 					name: "MDN Reference",
@@ -15973,7 +15986,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "miter | miter-clip | round | bevel | arcs",
-			relevance: 51,
+			relevance: 53,
 			references: [
 				{
 					name: "MDN Reference",
@@ -16031,7 +16044,7 @@ export const cssData: CSSDataV1 = {
 			name: "stroke-width",
 			browsers: ["E15", "FF1.5", "FFA4", "S4", "SM3.2", "C1", "CA18", "O15"],
 			syntax: "<length-percentage> | <number>",
-			relevance: 71,
+			relevance: 74,
 			references: [
 				{
 					name: "MDN Reference",
@@ -16156,7 +16169,7 @@ export const cssData: CSSDataV1 = {
 			name: "tab-size",
 			browsers: ["E79", "FF91", "FFA91", "S7", "SM7", "C21", "CA25", "O15"],
 			syntax: "<integer> | <length>",
-			relevance: 55,
+			relevance: 56,
 			references: [
 				{
 					name: "MDN Reference",
@@ -16369,7 +16382,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "start | middle | end",
-			relevance: 50,
+			relevance: 51,
 			references: [
 				{
 					name: "MDN Reference",
@@ -16390,25 +16403,28 @@ export const cssData: CSSDataV1 = {
 			values: [
 				{
 					name: "dashed",
-					browsers: ["E79", "FF50", "FFA50", "C57", "CA57", "O44"],
+					browsers: ["E79", "FF50", "FFA50", "S26.2", "SM26.2", "C57", "CA57", "O44"],
 					baseline: {
-						status: "false",
+						status: "low",
+						baseline_low_date: "2025-12-12",
 					},
 					description: "Produces a dashed line style.",
 				},
 				{
 					name: "dotted",
-					browsers: ["E79", "FF50", "FFA50", "C57", "CA57", "O44"],
+					browsers: ["E79", "FF50", "FFA50", "S26.2", "SM26.2", "C57", "CA57", "O44"],
 					baseline: {
-						status: "false",
+						status: "low",
+						baseline_low_date: "2025-12-12",
 					},
 					description: "Produces a dotted line.",
 				},
 				{
 					name: "double",
-					browsers: ["E79", "FF50", "FFA50", "C57", "CA57", "O44"],
+					browsers: ["E79", "FF50", "FFA50", "S26.2", "SM26.2", "C57", "CA57", "O44"],
 					baseline: {
-						status: "false",
+						status: "low",
+						baseline_low_date: "2025-12-12",
 					},
 					description: "Produces a double line.",
 				},
@@ -16444,9 +16460,10 @@ export const cssData: CSSDataV1 = {
 				},
 				{
 					name: "solid",
-					browsers: ["E79", "FF50", "FFA50", "C57", "CA57", "O44"],
+					browsers: ["E79", "FF50", "FFA50", "S26.2", "SM26.2", "C57", "CA57", "O44"],
 					baseline: {
-						status: "false",
+						status: "low",
+						baseline_low_date: "2025-12-12",
 					},
 					description: "Produces a solid line.",
 				},
@@ -16462,9 +16479,10 @@ export const cssData: CSSDataV1 = {
 				},
 				{
 					name: "wavy",
-					browsers: ["E79", "FF50", "FFA50", "C57", "CA57", "O44"],
+					browsers: ["E79", "FF50", "FFA50", "S26.2", "SM26.2", "C57", "CA57", "O44"],
 					baseline: {
-						status: "false",
+						status: "low",
+						baseline_low_date: "2025-12-12",
 					},
 					description: "Produces a wavy line.",
 				},
@@ -16490,7 +16508,7 @@ export const cssData: CSSDataV1 = {
 			name: "text-decoration-color",
 			browsers: ["E79", "FF36", "FFA36", "S12.1", "SM12.2", "C57", "CA57", "O44"],
 			syntax: "<color>",
-			relevance: 58,
+			relevance: 59,
 			references: [
 				{
 					name: "MDN Reference",
@@ -16627,7 +16645,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "solid | double | dotted | dashed | wavy",
-			relevance: 56,
+			relevance: 57,
 			references: [
 				{
 					name: "MDN Reference",
@@ -16665,11 +16683,11 @@ export const cssData: CSSDataV1 = {
 		},
 		{
 			name: "text-justify",
-			browsers: ["FF55", "FFA55", "IE11", "O19"],
+			browsers: ["E145", "FF55", "FFA55", "C145", "CA145", "IE11", "O129"],
 			values: [
 				{
 					name: "auto",
-					browsers: ["FF55", "FFA55"],
+					browsers: ["E145", "FF55", "FFA55", "C145", "CA145", "O129"],
 					baseline: {
 						status: "false",
 					},
@@ -16696,7 +16714,7 @@ export const cssData: CSSDataV1 = {
 				},
 				{
 					name: "inter-word",
-					browsers: ["FF55", "FFA55"],
+					browsers: ["E145", "FF55", "FFA55", "C145", "CA145", "O129"],
 					baseline: {
 						status: "false",
 					},
@@ -16802,7 +16820,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "[ clip | ellipsis | <string> ]{1,2}",
-			relevance: 82,
+			relevance: 83,
 			references: [
 				{
 					name: "MDN Reference",
@@ -16865,7 +16883,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "auto | optimizeSpeed | optimizeLegibility | geometricPrecision",
-			relevance: 66,
+			relevance: 68,
 			references: [
 				{
 					name: "MDN Reference",
@@ -16897,7 +16915,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "none | <shadow-t>#",
-			relevance: 72,
+			relevance: 71,
 			references: [
 				{
 					name: "MDN Reference",
@@ -16958,7 +16976,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "none | [ capitalize | uppercase | lowercase ] || full-width || full-size-kana | math-auto",
-			relevance: 86,
+			relevance: 87,
 			references: [
 				{
 					name: "MDN Reference",
@@ -16997,7 +17015,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "auto | from-font | [ under || [ left | right ] ]",
-			relevance: 52,
+			relevance: 55,
 			references: [
 				{
 					name: "MDN Reference",
@@ -17122,7 +17140,7 @@ export const cssData: CSSDataV1 = {
 			],
 			syntax:
 				"auto | none | [ [ pan-x | pan-left | pan-right ] || [ pan-y | pan-up | pan-down ] || pinch-zoom ] | manipulation",
-			relevance: 71,
+			relevance: 73,
 			references: [
 				{
 					name: "MDN Reference",
@@ -17247,7 +17265,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "none | <transform-list>",
-			relevance: 91,
+			relevance: 92,
 			references: [
 				{
 					name: "MDN Reference",
@@ -17268,7 +17286,7 @@ export const cssData: CSSDataV1 = {
 			browsers: ["E12", "FF16", "FFA16", "S9", "SM9", "C36", "CA36", "IE10", "O23"],
 			syntax:
 				"[ <length-percentage> | left | center | right | top | bottom ] | [ [ <length-percentage> | left | center | right ] && [ <length-percentage> | top | center | bottom ] ] <length>?",
-			relevance: 77,
+			relevance: 79,
 			references: [
 				{
 					name: "MDN Reference",
@@ -17309,7 +17327,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "flat | preserve-3d",
-			relevance: 56,
+			relevance: 58,
 			references: [
 				{
 					name: "MDN Reference",
@@ -17369,7 +17387,7 @@ export const cssData: CSSDataV1 = {
 			name: "transition-delay",
 			browsers: ["E12", "FF16", "FFA16", "S9", "SM9", "C26", "CA26", "IE10", "O12.1"],
 			syntax: "<time>#",
-			relevance: 64,
+			relevance: 67,
 			references: [
 				{
 					name: "MDN Reference",
@@ -17389,7 +17407,7 @@ export const cssData: CSSDataV1 = {
 			name: "transition-duration",
 			browsers: ["E12", "FF16", "FFA16", "S9", "SM9", "C26", "CA26", "IE10", "O12.1"],
 			syntax: "<time>#",
-			relevance: 70,
+			relevance: 73,
 			references: [
 				{
 					name: "MDN Reference",
@@ -17430,7 +17448,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "none | <single-transition-property>#",
-			relevance: 70,
+			relevance: 72,
 			references: [
 				{
 					name: "MDN Reference",
@@ -17449,7 +17467,7 @@ export const cssData: CSSDataV1 = {
 			name: "transition-timing-function",
 			browsers: ["E12", "FF16", "FFA16", "S9", "SM9", "C26", "CA26", "IE10", "O12.1"],
 			syntax: "<easing-function>#",
-			relevance: 69,
+			relevance: 71,
 			references: [
 				{
 					name: "MDN Reference",
@@ -17535,7 +17553,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "normal | embed | isolate | bidi-override | isolate-override | plaintext",
-			relevance: 56,
+			relevance: 59,
 			references: [
 				{
 					name: "MDN Reference",
@@ -17871,7 +17889,7 @@ export const cssData: CSSDataV1 = {
 			],
 			atRule: "@font-face",
 			syntax: "<unicode-range-token>#",
-			relevance: 71,
+			relevance: 73,
 			description:
 				"@font-face descriptor. Defines the set of Unicode codepoints that may be supported by the font face for which it is declared.",
 			restrictions: ["unicode-range"],
@@ -17926,7 +17944,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "auto | text | none | all",
-			relevance: 83,
+			relevance: 84,
 			references: [
 				{
 					name: "MDN Reference",
@@ -18091,7 +18109,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "visible | hidden | collapse",
-			relevance: 87,
+			relevance: 89,
 			references: [
 				{
 					name: "MDN Reference",
@@ -20037,7 +20055,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "auto | <animateable-feature>#",
-			relevance: 68,
+			relevance: 72,
 			references: [
 				{
 					name: "MDN Reference",
@@ -20089,7 +20107,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "normal | break-all | keep-all | break-word | auto-phrase",
-			relevance: 78,
+			relevance: 79,
 			references: [
 				{
 					name: "MDN Reference",
@@ -20120,7 +20138,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "normal | <length>",
-			relevance: 56,
+			relevance: 58,
 			references: [
 				{
 					name: "MDN Reference",
@@ -20210,7 +20228,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "horizontal-tb | vertical-rl | vertical-lr | sideways-rl | sideways-lr",
-			relevance: 53,
+			relevance: 54,
 			references: [
 				{
 					name: "MDN Reference",
@@ -20242,7 +20260,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "auto | <integer>",
-			relevance: 92,
+			relevance: 93,
 			references: [
 				{
 					name: "MDN Reference",
@@ -20267,7 +20285,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			syntax: "normal | reset | <number [0,∞]> || <percentage [0,∞]>",
-			relevance: 65,
+			relevance: 64,
 			references: [
 				{
 					name: "MDN Reference",
@@ -20579,9 +20597,41 @@ export const cssData: CSSDataV1 = {
 				"The -moz-window-shadow CSS property specifies whether a window will have a shadow. It only works on Mac OS X.",
 		},
 		{
+			name: "-webkit-border-after",
+			status: "nonstandard",
+			syntax: "<'border-top'>",
+			relevance: 0,
+			description:
+				"The -webkit-border-after CSS property is a shorthand for setting the width, style, and color of an element's logical block-end border.",
+		},
+		{
+			name: "-webkit-border-after-color",
+			status: "nonstandard",
+			syntax: "<'border-top-color'>",
+			relevance: 0,
+			description:
+				"The -webkit-border-after-color CSS property sets the color of an element's logical block-end border, which maps to a physical border depending on the element's writing mode, directionality, and text orientation.",
+		},
+		{
+			name: "-webkit-border-after-style",
+			status: "nonstandard",
+			syntax: "<'border-top-style'>",
+			relevance: 0,
+			description:
+				"The -webkit-border-after-style CSS property sets the style of an element's logical block-end border, which maps to a physical border depending on the element's writing mode, directionality, and text orientation.",
+		},
+		{
+			name: "-webkit-border-after-width",
+			status: "nonstandard",
+			syntax: "<'border-top-width'>",
+			relevance: 0,
+			description:
+				"The -webkit-border-after-width CSS property sets the width of an element's logical block-end border, which maps to a physical border depending on the element's writing mode, directionality, and text orientation.",
+		},
+		{
 			name: "-webkit-border-before",
 			status: "nonstandard",
-			syntax: "<'border-width'> || <'border-style'> || <color>",
+			syntax: "<'border-top'>",
 			relevance: 0,
 			browsers: ["E79", "S5.1", "SM5", "C8", "CA18", "O15"],
 			references: [
@@ -20599,7 +20649,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "-webkit-border-before-color",
 			status: "nonstandard",
-			syntax: "<color>",
+			syntax: "<'border-top-color'>",
 			relevance: 0,
 			description:
 				"The -webkit-border-before-color CSS property sets the color of the individual logical block start border in a single place in the style sheet.",
@@ -20607,7 +20657,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "-webkit-border-before-style",
 			status: "nonstandard",
-			syntax: "<'border-style'>",
+			syntax: "<'border-top-style'>",
 			relevance: 0,
 			description:
 				"The -webkit-border-before-style CSS property sets the style of the individual logical block start border in a single place in the style sheet.",
@@ -20615,10 +20665,74 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "-webkit-border-before-width",
 			status: "nonstandard",
-			syntax: "<'border-width'>",
+			syntax: "<'border-top-width'>",
 			relevance: 0,
 			description:
 				"The -webkit-border-before-width CSS property sets the width of the individual logical block start border in a single place in the style sheet.",
+		},
+		{
+			name: "-webkit-border-end",
+			status: "nonstandard",
+			syntax: "<'border-top'>",
+			relevance: 0,
+			description:
+				"The -webkit-border-end CSS property is a shorthand for setting the width, style, and color of an element's logical inline-end border.",
+		},
+		{
+			name: "-webkit-border-end-color",
+			status: "nonstandard",
+			syntax: "<'border-top-color'>",
+			relevance: 0,
+			description:
+				"The -webkit-border-end-color CSS property sets the color of an element's logical inline-end border, which maps to a physical border depending on the element's writing mode, directionality, and text orientation.",
+		},
+		{
+			name: "-webkit-border-end-style",
+			status: "nonstandard",
+			syntax: "<'border-top-style'>",
+			relevance: 0,
+			description:
+				"The -webkit-border-end-style CSS property sets the style of an element's logical inline-end border, which maps to a physical border depending on the element's writing mode, directionality, and text orientation.",
+		},
+		{
+			name: "-webkit-border-end-width",
+			status: "nonstandard",
+			syntax: "<'border-top-width'>",
+			relevance: 0,
+			description:
+				"The -webkit-border-end-width CSS property sets the width of an element's logical inline-end border, which maps to a physical border depending on the element's writing mode, directionality, and text orientation.",
+		},
+		{
+			name: "-webkit-border-start",
+			status: "nonstandard",
+			syntax: "<'border-top'>",
+			relevance: 0,
+			description:
+				"The -webkit-border-start CSS property is a shorthand for setting the width, style, and color of an element's logical inline-start border.",
+		},
+		{
+			name: "-webkit-border-start-color",
+			status: "nonstandard",
+			syntax: "<'border-top-color'>",
+			relevance: 0,
+			description:
+				"The -webkit-border-start-color CSS property sets the color of an element's logical inline-start border, which maps to a physical border depending on the element's writing mode, directionality, and text orientation.",
+		},
+		{
+			name: "-webkit-border-start-style",
+			status: "nonstandard",
+			syntax: "<'border-top-style'>",
+			relevance: 0,
+			description:
+				"The -webkit-border-start-style CSS property sets the style of an element's logical inline-start border, which maps to a physical border depending on the element's writing mode, directionality, and text orientation.",
+		},
+		{
+			name: "-webkit-border-start-width",
+			status: "nonstandard",
+			syntax: "<'border-top-width'>",
+			relevance: 0,
+			description:
+				"The -webkit-border-start-width CSS property sets the width of an element's logical inline-start border, which maps to a physical border depending on the element's writing mode, directionality, and text orientation.",
 		},
 		{
 			name: "-webkit-line-clamp",
@@ -20775,7 +20889,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "accent-color",
 			syntax: "auto | <color>",
-			relevance: 51,
+			relevance: 52,
 			browsers: ["E93", "FF92", "FFA92", "C93", "O79"],
 			references: [
 				{
@@ -20803,9 +20917,10 @@ export const cssData: CSSDataV1 = {
 			values: [
 				{
 					name: "baseline",
-					browsers: ["E79", "S5.1", "SM5", "C1", "CA18", "O15"],
+					browsers: ["E79", "FF149", "FFA149", "S5.1", "SM5", "C1", "CA18", "O15"],
 					baseline: {
-						status: "false",
+						status: "low",
+						baseline_low_date: "2026-03-24",
 					},
 				},
 				{
@@ -20824,9 +20939,10 @@ export const cssData: CSSDataV1 = {
 				},
 				{
 					name: "middle",
-					browsers: ["E79", "S5.1", "SM5", "C1", "CA18", "O15"],
+					browsers: ["E79", "FF149", "FFA149", "S5.1", "SM5", "C1", "CA18", "O15"],
 					baseline: {
-						status: "false",
+						status: "low",
+						baseline_low_date: "2026-03-24",
 					},
 				},
 				{
@@ -20859,7 +20975,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			relevance: 50,
-			browsers: ["E79", "S5.1", "SM5", "C1", "CA18", "O15"],
+			browsers: ["E79", "FF149", "FFA149", "S5.1", "SM5", "C1", "CA18", "O15"],
 			references: [
 				{
 					name: "MDN Reference",
@@ -20867,7 +20983,8 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			baseline: {
-				status: "false",
+				status: "low",
+				baseline_low_date: "2026-03-24",
 			},
 			description:
 				"The alignment-baseline CSS property specifies the specific baseline used to align the box's text and inline-level contents. Baseline alignment is the relationship among the baselines of multiple alignment subjects within an alignment context. When performing baseline alignment, the alignment-baseline property value specifies which baseline of the box is aligned to the corresponding baseline of its alignment context.",
@@ -20875,8 +20992,8 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "anchor-name",
 			syntax: "none | <dashed-ident>#",
-			relevance: 50,
-			browsers: ["E125", "FFpreview", "S26", "SM26", "C125", "CA125", "O111"],
+			relevance: 54,
+			browsers: ["E125", "FF147", "FFA147", "S26", "SM26", "C125", "CA125", "O111"],
 			references: [
 				{
 					name: "MDN Reference",
@@ -20884,7 +21001,8 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			baseline: {
-				status: "false",
+				status: "low",
+				baseline_low_date: "2026-01-13",
 			},
 			description:
 				"The anchor-name property declares that an element is an anchor element, and gives it a list of anchor names to be targeted by.",
@@ -20893,9 +21011,16 @@ export const cssData: CSSDataV1 = {
 			name: "anchor-scope",
 			syntax: "none | all | <dashed-ident>#",
 			relevance: 50,
-			browsers: ["E131", "FFpreview", "S26", "SM26", "C131", "CA131", "O116"],
+			browsers: ["E131", "FF147", "FFA147", "S26", "SM26", "C131", "CA131", "O116"],
+			references: [
+				{
+					name: "MDN Reference",
+					url: "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/anchor-scope",
+				},
+			],
 			baseline: {
-				status: "false",
+				status: "low",
+				baseline_low_date: "2026-01-13",
 			},
 			description:
 				"This property scopes the specified anchor names, and lookups for these anchor names, to this element’s subtree",
@@ -20912,16 +21037,17 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			baseline: {
-				status: "low",
+				status: "high",
 				baseline_low_date: "2023-07-04",
+				baseline_high_date: "2026-01-04",
 			},
 			description: "The composite operation to use when multiple animations affect the same property.",
 		},
 		{
 			name: "animation-range",
 			syntax: "[ <'animation-range-start'> <'animation-range-end'>? ]#",
-			relevance: 50,
-			browsers: ["E115", "S26", "SM26", "C115", "CA115", "O101"],
+			relevance: 51,
+			browsers: ["E115", "FFpreview", "S26", "SM26", "C115", "CA115", "O101"],
 			references: [
 				{
 					name: "MDN Reference",
@@ -20938,7 +21064,7 @@ export const cssData: CSSDataV1 = {
 			name: "animation-range-end",
 			syntax: "[ normal | <length-percentage> | <timeline-range-name> <length-percentage>? ]#",
 			relevance: 50,
-			browsers: ["E115", "S26", "SM26", "C115", "CA115", "O101"],
+			browsers: ["E115", "FFpreview", "S26", "SM26", "C115", "CA115", "O101"],
 			references: [
 				{
 					name: "MDN Reference",
@@ -20955,7 +21081,7 @@ export const cssData: CSSDataV1 = {
 			name: "animation-range-start",
 			syntax: "[ normal | <length-percentage> | <timeline-range-name> <length-percentage>? ]#",
 			relevance: 50,
-			browsers: ["E115", "S26", "SM26", "C115", "CA115", "O101"],
+			browsers: ["E115", "FFpreview", "S26", "SM26", "C115", "CA115", "O101"],
 			references: [
 				{
 					name: "MDN Reference",
@@ -20971,7 +21097,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "animation-timeline",
 			syntax: "<single-animation-timeline>#",
-			relevance: 50,
+			relevance: 53,
 			browsers: ["E115", "S26", "SM26", "C115", "CA115", "O101"],
 			references: [
 				{
@@ -20986,9 +21112,19 @@ export const cssData: CSSDataV1 = {
 				"Specifies the names of one or more @scroll-timeline at-rules to describe the element's scroll animations.",
 		},
 		{
+			name: "animation-trigger",
+			syntax: "[ none | [ <dashed-ident> <animation-action>+ ]+ ]#",
+			relevance: 50,
+			browsers: ["E146", "C146", "CA146", "O130"],
+			baseline: {
+				status: "false",
+			},
+			description: "Specifies the event or condition that triggers the start of an animation.",
+		},
+		{
 			name: "appearance",
 			syntax: "none | auto | <compat-auto> | <compat-special>",
-			relevance: 72,
+			relevance: 77,
 			browsers: ["E84", "FF80", "FFA80", "S15.4", "SM15.4", "C84", "CA84", "O70"],
 			references: [
 				{
@@ -21006,7 +21142,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "aspect-ratio",
 			syntax: "auto || <ratio>",
-			relevance: 67,
+			relevance: 69,
 			browsers: ["E88", "FF89", "FFA89", "S15", "SM15", "C88", "CA88", "O74"],
 			references: [
 				{
@@ -21025,7 +21161,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "backdrop-filter",
 			syntax: "none | <filter-value-list>",
-			relevance: 65,
+			relevance: 68,
 			browsers: ["E79", "FF103", "FFA103", "S18", "SM18", "C76", "CA76", "O63"],
 			references: [
 				{
@@ -21044,17 +21180,63 @@ export const cssData: CSSDataV1 = {
 			name: "baseline-shift",
 			syntax: "<length-percentage> | sub | super | baseline",
 			relevance: 50,
-			browsers: ["E79", "S4", "SM3.2", "C1", "CA18", "O15"],
+			browsers: ["E79", "FF149", "FFA149", "S4", "SM3.2", "C1", "CA18", "O15"],
+			references: [
+				{
+					name: "MDN Reference",
+					url: "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/baseline-shift",
+				},
+			],
 			baseline: {
-				status: "false",
+				status: "low",
+				baseline_low_date: "2026-03-24",
 			},
 			description:
 				"Allows repositioning of the dominant-baseline relative to the dominant-baseline of the parent text content element. The shifted object might be a sub- or superscript.",
 		},
 		{
-			name: "border-block",
-			syntax: "<'border-block-start'>",
+			name: "baseline-source",
+			syntax: "auto | first | last",
+			values: [
+				{
+					name: "auto",
+					browsers: ["E111", "FF115", "FFA115", "C111", "CA111", "O97"],
+					baseline: {
+						status: "false",
+					},
+				},
+				{
+					name: "first",
+					browsers: ["E111", "FF115", "FFA115", "C111", "CA111", "O97"],
+					baseline: {
+						status: "false",
+					},
+				},
+				{
+					name: "last",
+					browsers: ["E111", "FF115", "FFA115", "C111", "CA111", "O97"],
+					baseline: {
+						status: "false",
+					},
+				},
+			],
 			relevance: 50,
+			browsers: ["E111", "FF115", "FFA115", "C111", "CA111", "O97"],
+			references: [
+				{
+					name: "MDN Reference",
+					url: "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/baseline-source",
+				},
+			],
+			baseline: {
+				status: "false",
+			},
+			description: "Determines the baseline used for text alignment and vertical positioning.",
+		},
+		{
+			name: "border-block",
+			syntax: "<'border-top'>",
+			relevance: 51,
 			browsers: ["E87", "FF66", "FFA66", "S14.1", "SM14.5", "C87", "CA87", "O73"],
 			references: [
 				{
@@ -21130,7 +21312,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "border-end-end-radius",
 			syntax: "<'border-top-left-radius'>",
-			relevance: 56,
+			relevance: 60,
 			browsers: ["E89", "FF66", "FFA66", "S15", "SM15", "C89", "CA89", "O75"],
 			references: [
 				{
@@ -21149,7 +21331,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "border-end-start-radius",
 			syntax: "<'border-top-left-radius'>",
-			relevance: 56,
+			relevance: 59,
 			browsers: ["E89", "FF66", "FFA66", "S15", "SM15", "C89", "CA89", "O75"],
 			references: [
 				{
@@ -21167,8 +21349,8 @@ export const cssData: CSSDataV1 = {
 		},
 		{
 			name: "border-inline",
-			syntax: "<'border-block-start'>",
-			relevance: 50,
+			syntax: "<'border-top'>",
+			relevance: 51,
 			browsers: ["E87", "FF66", "FFA66", "S14.1", "SM14.5", "C87", "CA87", "O73"],
 			references: [
 				{
@@ -21242,9 +21424,20 @@ export const cssData: CSSDataV1 = {
 				"The border-inline-width CSS property defines the width of the logical inline borders of an element, which maps to a physical border width depending on the element's writing mode, directionality, and text orientation. It corresponds to the border-top-width and border-bottom-width, or border-left-width, and border-right-width property depending on the values defined for writing-mode, direction, and text-orientation.",
 		},
 		{
+			name: "border-shape",
+			syntax: "none | [ <basic-shape> <geometry-box>?]{1,2}",
+			relevance: 50,
+			browsers: ["E147", "C147", "CA147", "O131"],
+			baseline: {
+				status: "false",
+			},
+			description:
+				"The border-shape CSS property defines the shape of an element's border using one or two <basic-shape> values.",
+		},
+		{
 			name: "border-start-end-radius",
 			syntax: "<'border-top-left-radius'>",
-			relevance: 56,
+			relevance: 59,
 			browsers: ["E89", "FF66", "FFA66", "S15", "SM15", "C89", "CA89", "O75"],
 			references: [
 				{
@@ -21263,7 +21456,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "border-start-start-radius",
 			syntax: "<'border-top-left-radius'>",
-			relevance: 56,
+			relevance: 59,
 			browsers: ["E89", "FF66", "FFA66", "S15", "SM15", "C89", "CA89", "O75"],
 			references: [
 				{
@@ -21490,9 +21683,41 @@ export const cssData: CSSDataV1 = {
 		},
 		{
 			name: "caret",
-			syntax: "<'caret-color'> || <'caret-shape'>",
+			syntax: "<'caret-color'> || <'caret-animation'> || <'caret-shape'>",
 			relevance: 50,
 			description: "Shorthand for setting caret-color and caret-shape.",
+		},
+		{
+			name: "caret-animation",
+			syntax: "auto | manual",
+			values: [
+				{
+					name: "auto",
+					browsers: ["E140", "C140", "CA140", "O124"],
+					baseline: {
+						status: "false",
+					},
+				},
+				{
+					name: "manual",
+					browsers: ["E140", "C140", "CA140", "O124"],
+					baseline: {
+						status: "false",
+					},
+				},
+			],
+			relevance: 50,
+			browsers: ["E140", "C140", "CA140", "O124"],
+			references: [
+				{
+					name: "MDN Reference",
+					url: "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/caret-animation",
+				},
+			],
+			baseline: {
+				status: "false",
+			},
+			description: "Controls whether the text input caret (text cursor) animates.",
 		},
 		{
 			name: "caret-shape",
@@ -21500,35 +21725,35 @@ export const cssData: CSSDataV1 = {
 			values: [
 				{
 					name: "auto",
-					browsers: ["O124"],
+					browsers: ["E144", "C144", "CA144", "O128"],
 					baseline: {
 						status: "false",
 					},
 				},
 				{
 					name: "bar",
-					browsers: ["O124"],
+					browsers: ["E144", "C144", "CA144", "O128"],
 					baseline: {
 						status: "false",
 					},
 				},
 				{
 					name: "block",
-					browsers: ["O124"],
+					browsers: ["E144", "C144", "CA144", "O128"],
 					baseline: {
 						status: "false",
 					},
 				},
 				{
 					name: "underscore",
-					browsers: ["O124"],
+					browsers: ["E144", "C144", "CA144", "O128"],
 					baseline: {
 						status: "false",
 					},
 				},
 			],
 			relevance: 50,
-			browsers: ["O124"],
+			browsers: ["E144", "C144", "CA144", "O128"],
 			references: [
 				{
 					name: "MDN Reference",
@@ -21543,7 +21768,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "color-scheme",
 			syntax: "normal | [ light | dark | <custom-ident> ]+ && only?",
-			relevance: 58,
+			relevance: 62,
 			browsers: ["E81", "FF96", "FFA96", "S13", "SM13", "C81", "CA81", "O68"],
 			references: [
 				{
@@ -21560,6 +21785,61 @@ export const cssData: CSSDataV1 = {
 				"The color-scheme CSS property allows an element to indicate which color schemes it can comfortably be rendered in.",
 		},
 		{
+			name: "column-height",
+			syntax: "auto | <length [0,∞]>",
+			relevance: 50,
+			browsers: ["E145", "C145", "CA145", "O129"],
+			references: [
+				{
+					name: "MDN Reference",
+					url: "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-height",
+				},
+			],
+			baseline: {
+				status: "false",
+			},
+			description: "Specifies the height constraint for CSS columns in multi-column layouts.",
+		},
+		{
+			name: "column-wrap",
+			syntax: "auto | nowrap | wrap",
+			values: [
+				{
+					name: "auto",
+					browsers: ["E145", "C145", "CA145", "O129"],
+					baseline: {
+						status: "false",
+					},
+				},
+				{
+					name: "nowrap",
+					browsers: ["E145", "C145", "CA145", "O129"],
+					baseline: {
+						status: "false",
+					},
+				},
+				{
+					name: "wrap",
+					browsers: ["E145", "C145", "CA145", "O129"],
+					baseline: {
+						status: "false",
+					},
+				},
+			],
+			relevance: 50,
+			browsers: ["E145", "C145", "CA145", "O129"],
+			references: [
+				{
+					name: "MDN Reference",
+					url: "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-wrap",
+				},
+			],
+			baseline: {
+				status: "false",
+			},
+			description: "Determines whether content wraps between columns in multi-column layouts.",
+		},
+		{
 			name: "contain-intrinsic-block-size",
 			syntax: "auto? [ none | <length> ]",
 			relevance: 50,
@@ -21571,8 +21851,9 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			baseline: {
-				status: "low",
+				status: "high",
 				baseline_low_date: "2023-09-18",
+				baseline_high_date: "2026-03-18",
 			},
 			description: "Block size of an element when the element is subject to size containment.",
 		},
@@ -21588,8 +21869,9 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			baseline: {
-				status: "low",
+				status: "high",
 				baseline_low_date: "2023-09-18",
+				baseline_high_date: "2026-03-18",
 			},
 			description: "Height of an element when the element is subject to size containment.",
 		},
@@ -21605,15 +21887,16 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			baseline: {
-				status: "low",
+				status: "high",
 				baseline_low_date: "2023-09-18",
+				baseline_high_date: "2026-03-18",
 			},
 			description: "Inline size of an element when the element is subject to size containment.",
 		},
 		{
 			name: "contain-intrinsic-size",
 			syntax: "[ auto? [ none | <length> ] ]{1,2}",
-			relevance: 53,
+			relevance: 54,
 			browsers: ["E83", "FF107", "FFA107", "S17", "SM17", "C83", "CA83", "O69"],
 			references: [
 				{
@@ -21622,8 +21905,9 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			baseline: {
-				status: "low",
+				status: "high",
 				baseline_low_date: "2023-09-18",
+				baseline_high_date: "2026-03-18",
 			},
 			description: "Size of an element when the element is subject to size containment.",
 		},
@@ -21639,15 +21923,16 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			baseline: {
-				status: "low",
+				status: "high",
 				baseline_low_date: "2023-09-18",
+				baseline_high_date: "2026-03-18",
 			},
 			description: "Width of an element when the element is subject to size containment.",
 		},
 		{
 			name: "container",
 			syntax: "<'container-name'> [ / <'container-type'> ]?",
-			relevance: 53,
+			relevance: 52,
 			browsers: ["E105", "FF110", "FFA110", "S16", "SM16", "C105", "CA105", "O91"],
 			references: [
 				{
@@ -21666,7 +21951,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "container-name",
 			syntax: "none | <custom-ident>+",
-			relevance: 51,
+			relevance: 57,
 			browsers: ["E105", "FF110", "FFA110", "S16", "SM16", "C105", "CA105", "O91"],
 			references: [
 				{
@@ -21685,7 +21970,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "container-type",
 			syntax: "normal | [ [ size | inline-size ] || scroll-state ]",
-			relevance: 54,
+			relevance: 62,
 			browsers: ["E105", "FF110", "FFA110", "S16", "SM16", "C105", "CA105", "O91"],
 			references: [
 				{
@@ -21730,7 +22015,7 @@ export const cssData: CSSDataV1 = {
 					},
 				},
 			],
-			relevance: 52,
+			relevance: 55,
 			browsers: ["E85", "FF125", "FFA125", "S18", "SM18", "C85", "CA85", "O71"],
 			references: [
 				{
@@ -21744,6 +22029,279 @@ export const cssData: CSSDataV1 = {
 			},
 			description:
 				"Controls whether or not an element renders its contents at all, along with forcing a strong set of containments, allowing user agents to potentially omit large swathes of layout and rendering work until it becomes needed.",
+		},
+		{
+			name: "corner-block-end-shape",
+			syntax: "<corner-shape-value>{1,2}",
+			relevance: 50,
+			browsers: ["E139", "C139", "CA139", "O123"],
+			references: [
+				{
+					name: "MDN Reference",
+					url: "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-block-end-shape",
+				},
+			],
+			baseline: {
+				status: "false",
+			},
+			description: "Specifies the shape of corners at the block-end direction within their border-radius area.",
+		},
+		{
+			name: "corner-block-start-shape",
+			syntax: "<corner-shape-value>{1,2}",
+			relevance: 50,
+			browsers: ["E139", "C139", "CA139", "O123"],
+			references: [
+				{
+					name: "MDN Reference",
+					url: "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-block-start-shape",
+				},
+			],
+			baseline: {
+				status: "false",
+			},
+			description: "Specifies the shape of corners at the block-start direction within their border-radius area.",
+		},
+		{
+			name: "corner-bottom-shape",
+			syntax: "<corner-shape-value>{1,2}",
+			relevance: 50,
+			browsers: ["E139", "C139", "CA139", "O123"],
+			references: [
+				{
+					name: "MDN Reference",
+					url: "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-bottom-shape",
+				},
+			],
+			baseline: {
+				status: "false",
+			},
+			description: "Specifies the shape of both corners on a box's bottom edge, within their border-radius area.",
+		},
+		{
+			name: "corner-bottom-left-shape",
+			syntax: "<corner-shape-value>",
+			relevance: 50,
+			browsers: ["E139", "C139", "CA139", "O123"],
+			references: [
+				{
+					name: "MDN Reference",
+					url: "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-bottom-left-shape",
+				},
+			],
+			baseline: {
+				status: "false",
+			},
+			description: "Specifies the shape of a box's bottom-left corner, within its border-radius area.",
+		},
+		{
+			name: "corner-bottom-right-shape",
+			syntax: "<corner-shape-value>",
+			relevance: 50,
+			browsers: ["E139", "C139", "CA139", "O123"],
+			references: [
+				{
+					name: "MDN Reference",
+					url: "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-bottom-right-shape",
+				},
+			],
+			baseline: {
+				status: "false",
+			},
+			description: "Specifies the shape of a box's bottom-right corner, within its border-radius area.",
+		},
+		{
+			name: "corner-end-end-shape",
+			syntax: "<corner-shape-value>",
+			relevance: 50,
+			browsers: ["E139", "C139", "CA139", "O123"],
+			references: [
+				{
+					name: "MDN Reference",
+					url: "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-end-end-shape",
+				},
+			],
+			baseline: {
+				status: "false",
+			},
+			description: "Specifies the shape of a box's block-end and inline-end corner, within its border-radius area.",
+		},
+		{
+			name: "corner-end-start-shape",
+			syntax: "<corner-shape-value>",
+			relevance: 50,
+			browsers: ["E139", "C139", "CA139", "O123"],
+			references: [
+				{
+					name: "MDN Reference",
+					url: "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-end-start-shape",
+				},
+			],
+			baseline: {
+				status: "false",
+			},
+			description: "Specifies the shape of a box's block-end and inline-start corner, within its border-radius area.",
+		},
+		{
+			name: "corner-inline-end-shape",
+			syntax: "<corner-shape-value>{1,2}",
+			relevance: 50,
+			browsers: ["E139", "C139", "CA139", "O123"],
+			references: [
+				{
+					name: "MDN Reference",
+					url: "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-inline-end-shape",
+				},
+			],
+			baseline: {
+				status: "false",
+			},
+			description: "Specifies the shape of both corners on a box's inline-end edge, within their border-radius area.",
+		},
+		{
+			name: "corner-inline-start-shape",
+			syntax: "<corner-shape-value>{1,2}",
+			relevance: 50,
+			browsers: ["E139", "C139", "CA139", "O123"],
+			references: [
+				{
+					name: "MDN Reference",
+					url: "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-inline-start-shape",
+				},
+			],
+			baseline: {
+				status: "false",
+			},
+			description: "Specifies the shape of both corners on a box's inline-start edge, within their border-radius area.",
+		},
+		{
+			name: "corner-left-shape",
+			syntax: "<corner-shape-value>{1,2}",
+			relevance: 50,
+			browsers: ["E139", "C139", "CA139", "O123"],
+			references: [
+				{
+					name: "MDN Reference",
+					url: "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-left-shape",
+				},
+			],
+			baseline: {
+				status: "false",
+			},
+			description: "Specifies the shape of both corners on a box's left-hand edge, within their border-radius area.",
+		},
+		{
+			name: "corner-right-shape",
+			syntax: "<corner-shape-value>{1,2}",
+			relevance: 50,
+			browsers: ["E139", "C139", "CA139", "O123"],
+			references: [
+				{
+					name: "MDN Reference",
+					url: "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-right-shape",
+				},
+			],
+			baseline: {
+				status: "false",
+			},
+			description: "Specifies the shape of both corners on a box's right-hand edge, within their border-radius area.",
+		},
+		{
+			name: "corner-shape",
+			syntax: "<corner-shape-value>{1,4}",
+			relevance: 50,
+			browsers: ["E139", "C139", "CA139", "O123"],
+			references: [
+				{
+					name: "MDN Reference",
+					url: "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-shape",
+				},
+			],
+			baseline: {
+				status: "false",
+			},
+			description:
+				"Modifies the shape of rounded corners created by the border-radius property and its associated longhands.",
+		},
+		{
+			name: "corner-start-start-shape",
+			syntax: "<corner-shape-value>",
+			relevance: 50,
+			browsers: ["E139", "C139", "CA139", "O123"],
+			references: [
+				{
+					name: "MDN Reference",
+					url: "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-start-start-shape",
+				},
+			],
+			baseline: {
+				status: "false",
+			},
+			description: "Specifies the shape of a box's block-start and inline-start corner, within its border-radius area.",
+		},
+		{
+			name: "corner-start-end-shape",
+			syntax: "<corner-shape-value>",
+			relevance: 50,
+			browsers: ["E139", "C139", "CA139", "O123"],
+			references: [
+				{
+					name: "MDN Reference",
+					url: "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-start-end-shape",
+				},
+			],
+			baseline: {
+				status: "false",
+			},
+			description: "Specifies the shape of a box's block-start and inline-end corner, within its border-radius area.",
+		},
+		{
+			name: "corner-top-shape",
+			syntax: "<corner-shape-value>{1,2}",
+			relevance: 50,
+			browsers: ["E139", "C139", "CA139", "O123"],
+			references: [
+				{
+					name: "MDN Reference",
+					url: "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-top-shape",
+				},
+			],
+			baseline: {
+				status: "false",
+			},
+			description: "Specifies the shape of both corners on a box's top edge, within their border-radius area.",
+		},
+		{
+			name: "corner-top-left-shape",
+			syntax: "<corner-shape-value>",
+			relevance: 50,
+			browsers: ["E139", "C139", "CA139", "O123"],
+			references: [
+				{
+					name: "MDN Reference",
+					url: "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-top-left-shape",
+				},
+			],
+			baseline: {
+				status: "false",
+			},
+			description: "Specifies the shape of a box's top-left corner, within its border-radius area.",
+		},
+		{
+			name: "corner-top-right-shape",
+			syntax: "<corner-shape-value>",
+			relevance: 50,
+			browsers: ["E139", "C139", "CA139", "O123"],
+			references: [
+				{
+					name: "MDN Reference",
+					url: "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-top-right-shape",
+				},
+			],
+			baseline: {
+				status: "false",
+			},
+			description: "Specifies the shape of a box's top-right corner, within its border-radius area.",
 		},
 		{
 			name: "counter-set",
@@ -21766,7 +22324,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "cx",
 			syntax: "<length> | <percentage>",
-			relevance: 52,
+			relevance: 54,
 			browsers: ["E79", "FF69", "FFA79", "S9", "SM9", "C43", "CA43", "O30"],
 			references: [
 				{
@@ -21785,7 +22343,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "cy",
 			syntax: "<length> | <percentage>",
-			relevance: 52,
+			relevance: 54,
 			browsers: ["E79", "FF69", "FFA79", "S9", "SM9", "C43", "CA43", "O30"],
 			references: [
 				{
@@ -21833,6 +22391,10 @@ export const cssData: CSSDataV1 = {
 				},
 				{
 					name: "text-bottom",
+					browsers: ["FF149", "FFA149"],
+					baseline: {
+						status: "false",
+					},
 				},
 				{
 					name: "alphabetic",
@@ -21890,6 +22452,10 @@ export const cssData: CSSDataV1 = {
 				},
 				{
 					name: "text-top",
+					browsers: ["FF149", "FFA149"],
+					baseline: {
+						status: "false",
+					},
 				},
 			],
 			relevance: 50,
@@ -21909,27 +22475,42 @@ export const cssData: CSSDataV1 = {
 				"The dominant-baseline CSS property specifies the specific baseline used to align the box's text and inline-level contents. It also indicates the default alignment baseline of any boxes participating in baseline alignment in the box's alignment context. If present, it overrides the shape's dominant-baseline attribute.",
 		},
 		{
+			name: "dynamic-range-limit",
+			syntax: "standard | no-limit | constrained | <dynamic-range-limit-mix()>",
+			relevance: 50,
+			browsers: ["E136", "S26", "SM26", "C136", "CA136", "O121"],
+			references: [
+				{
+					name: "MDN Reference",
+					url: "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/dynamic-range-limit",
+				},
+			],
+			baseline: {
+				status: "false",
+			},
+			description: "Specifies the maximum luminance allowed for High Dynamic Range (HDR) content.",
+		},
+		{
 			name: "field-sizing",
-			status: "experimental",
 			syntax: "content | fixed",
 			values: [
 				{
 					name: "content",
-					browsers: ["E123", "Spreview", "C123", "CA123", "O109"],
+					browsers: ["E123", "S26.2", "SM26.2", "C123", "CA123", "O109"],
 					baseline: {
 						status: "false",
 					},
 				},
 				{
 					name: "fixed",
-					browsers: ["E123", "Spreview", "C123", "CA123", "O109"],
+					browsers: ["E123", "S26.2", "SM26.2", "C123", "CA123", "O109"],
 					baseline: {
 						status: "false",
 					},
 				},
 			],
-			relevance: 50,
-			browsers: ["E123", "Spreview", "C123", "CA123", "O109"],
+			relevance: 51,
+			browsers: ["E123", "S26.2", "SM26.2", "C123", "CA123", "O109"],
 			references: [
 				{
 					name: "MDN Reference",
@@ -21941,6 +22522,13 @@ export const cssData: CSSDataV1 = {
 			},
 			description:
 				"The field-sizing CSS property enables you to control the sizing behavior of elements that are given a default preferred size, such as form control elements. This property enables you to override the default sizing behavior, allowing form controls to adjust in size to fit their contents.",
+		},
+		{
+			name: "flex-line-count",
+			syntax: "<integer [1,∞]>",
+			relevance: 50,
+			description:
+				"The flex-line-count CSS property sets the minimum number of lines over which flex items are balanced when flex-wrap or flex-flow includes the balance keyword.",
 		},
 		{
 			name: "font-optical-sizing",
@@ -21965,7 +22553,7 @@ export const cssData: CSSDataV1 = {
 					},
 				},
 			],
-			relevance: 50,
+			relevance: 55,
 			browsers: ["E17", "FF62", "FFA62", "S13.1", "SM13.4", "C79", "CA79", "O66"],
 			references: [
 				{
@@ -22219,7 +22807,7 @@ export const cssData: CSSDataV1 = {
 			name: "font-variation-settings",
 			atRule: "@font-face",
 			syntax: "normal | [ <string> <number> ]#",
-			relevance: 59,
+			relevance: 63,
 			browsers: ["E17", "FF62", "FFA62", "S11", "SM11", "C62", "CA62", "O49"],
 			references: [
 				{
@@ -22242,10 +22830,16 @@ export const cssData: CSSDataV1 = {
 				"normal | <percentage [0,∞]> | ultra-condensed | extra-condensed | condensed | semi-condensed | semi-expanded | expanded | extra-expanded | ultra-expanded",
 			relevance: 50,
 			browsers: ["S18.4"],
+			references: [
+				{
+					name: "MDN Reference",
+					url: "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-width",
+				},
+			],
 			baseline: {
 				status: "false",
 			},
-			description: "",
+			description: "Controls the width variant of font selection, such as condensed or expanded.",
 		},
 		{
 			name: "forced-color-adjust",
@@ -22273,7 +22867,7 @@ export const cssData: CSSDataV1 = {
 					},
 				},
 			],
-			relevance: 59,
+			relevance: 61,
 			browsers: ["E79", "FF113", "FFA113", "C89", "CA89", "IE10", "O75"],
 			references: [
 				{
@@ -22288,9 +22882,33 @@ export const cssData: CSSDataV1 = {
 				"Allows authors to opt certain elements out of forced colors mode. This then restores the control of those values to CSS",
 		},
 		{
+			name: "frame-sizing",
+			syntax: "auto | content-width | content-height | content-block-size | content-inline-size",
+			values: [
+				{
+					name: "auto",
+				},
+				{
+					name: "content-width",
+				},
+				{
+					name: "content-height",
+				},
+				{
+					name: "content-block-size",
+				},
+				{
+					name: "content-inline-size",
+				},
+			],
+			relevance: 50,
+			description:
+				"The frame-sizing CSS property allows an <iframe> element to match the horizontal or vertical layout size of its embedded document, provided that document opts in to sharing its size.",
+		},
+		{
 			name: "gap",
 			syntax: "<'row-gap'> <'column-gap'>?",
-			relevance: 80,
+			relevance: 84,
 			browsers: ["E16", "FF52", "FFA52", "S10.1", "SM10.3", "C57", "CA57", "O44"],
 			references: [
 				{
@@ -22310,6 +22928,7 @@ export const cssData: CSSDataV1 = {
 			name: "hanging-punctuation",
 			syntax: "none | [ first || [ force-end | allow-end ] || last ]",
 			relevance: 50,
+			browsers: ["S26.5", "SM26.5"],
 			references: [
 				{
 					name: "MDN Reference",
@@ -22334,8 +22953,9 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			baseline: {
-				status: "low",
+				status: "high",
 				baseline_low_date: "2023-09-18",
+				baseline_high_date: "2026-03-18",
 			},
 			description: "A hyphenate character used at the end of a line.",
 		},
@@ -22391,7 +23011,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "inset",
 			syntax: "<'top'>{1,4}",
-			relevance: 68,
+			relevance: 75,
 			browsers: ["E87", "FF66", "FFA66", "S14.1", "SM14.5", "C87", "CA87", "O73"],
 			references: [
 				{
@@ -22410,7 +23030,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "inset-block",
 			syntax: "<'top'>{1,2}",
-			relevance: 53,
+			relevance: 57,
 			browsers: ["E87", "FF63", "FFA63", "S14.1", "SM14.5", "C87", "CA87", "O73"],
 			references: [
 				{
@@ -22429,7 +23049,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "inset-block-end",
 			syntax: "<'top'>",
-			relevance: 53,
+			relevance: 56,
 			browsers: ["E87", "FF63", "FFA63", "S14.1", "SM14.5", "C87", "CA87", "O73"],
 			references: [
 				{
@@ -22448,7 +23068,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "inset-block-start",
 			syntax: "<'top'>",
-			relevance: 55,
+			relevance: 60,
 			browsers: ["E87", "FF63", "FFA63", "S14.1", "SM14.5", "C87", "CA87", "O73"],
 			references: [
 				{
@@ -22467,7 +23087,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "inset-inline",
 			syntax: "<'top'>{1,2}",
-			relevance: 54,
+			relevance: 59,
 			browsers: ["E87", "FF63", "FFA63", "S14.1", "SM14.5", "C87", "CA87", "O73"],
 			references: [
 				{
@@ -22486,7 +23106,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "inset-inline-end",
 			syntax: "<'top'>",
-			relevance: 56,
+			relevance: 62,
 			browsers: ["E87", "FF63", "FFA63", "S14.1", "SM14.5", "C87", "CA87", "O73"],
 			references: [
 				{
@@ -22505,7 +23125,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "inset-inline-start",
 			syntax: "<'top'>",
-			relevance: 57,
+			relevance: 63,
 			browsers: ["E87", "FF63", "FFA63", "S14.1", "SM14.5", "C87", "CA87", "O73"],
 			references: [
 				{
@@ -22541,7 +23161,7 @@ export const cssData: CSSDataV1 = {
 					},
 				},
 			],
-			relevance: 50,
+			relevance: 55,
 			browsers: ["E129", "C129", "CA129", "O115"],
 			references: [
 				{
@@ -22554,6 +23174,86 @@ export const cssData: CSSDataV1 = {
 			},
 			description:
 				"The interpolate-size CSS property allows you to enable animations and transitions between a <length-percentage> value and an intrinsic size value such as auto, fit-content, or max-content.",
+		},
+		{
+			name: "interactivity",
+			syntax: "auto | inert",
+			values: [
+				{
+					name: "auto",
+					browsers: ["E135", "C135", "CA135", "O120"],
+					baseline: {
+						status: "false",
+					},
+				},
+				{
+					name: "inert",
+					browsers: ["E135", "C135", "CA135", "O120"],
+					baseline: {
+						status: "false",
+					},
+				},
+			],
+			relevance: 50,
+			browsers: ["E135", "C135", "CA135", "O120"],
+			references: [
+				{
+					name: "MDN Reference",
+					url: "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/interactivity",
+				},
+			],
+			baseline: {
+				status: "false",
+			},
+			description: "Specifies whether an element and its descendant nodes are set to be inert.",
+		},
+		{
+			name: "interest-delay",
+			syntax: "<'interest-delay-start'>{1,2}",
+			relevance: 50,
+			browsers: ["E142", "C142", "CA142", "O126"],
+			references: [
+				{
+					name: "MDN Reference",
+					url: "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/interest-delay",
+				},
+			],
+			baseline: {
+				status: "false",
+			},
+			description: "Specifies a delay before an element becomes the target of user interest signals.",
+		},
+		{
+			name: "interest-delay-end",
+			syntax: "normal | <time>",
+			relevance: 50,
+			browsers: ["E142", "C142", "CA142", "O126"],
+			references: [
+				{
+					name: "MDN Reference",
+					url: "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/interest-delay-end",
+				},
+			],
+			baseline: {
+				status: "false",
+			},
+			description: "Specifies the end time of a delay period for user interest signals.",
+		},
+		{
+			name: "interest-delay-start",
+			syntax: "normal | <time>",
+			relevance: 50,
+			browsers: ["E142", "C142", "CA142", "O126"],
+			references: [
+				{
+					name: "MDN Reference",
+					url: "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/interest-delay-start",
+				},
+			],
+			baseline: {
+				status: "false",
+			},
+			description: "Specifies the start time of a delay period for user interest signals.",
 		},
 		{
 			name: "justify-tracks",
@@ -22589,9 +23289,17 @@ export const cssData: CSSDataV1 = {
 				"The line-height-step CSS property defines the step units for line box heights. When the step unit is positive, line box heights are rounded up to the closest multiple of the unit. Negative values are invalid.",
 		},
 		{
+			name: "link-parameters",
+			status: "experimental",
+			syntax: "none | <param()>#",
+			relevance: 50,
+			description:
+				"The link-parameters CSS property passes values to external resources, such as SVG images, for use by the env() CSS function.",
+		},
+		{
 			name: "margin-block",
 			syntax: "<'margin-top'>{1,2}",
-			relevance: 56,
+			relevance: 61,
 			browsers: ["E87", "FF66", "FFA66", "S14.1", "SM14.5", "C87", "CA87", "O73"],
 			references: [
 				{
@@ -22610,7 +23318,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "margin-inline",
 			syntax: "<'margin-top'>{1,2}",
-			relevance: 57,
+			relevance: 63,
 			browsers: ["E87", "FF66", "FFA66", "S14.1", "SM14.5", "C87", "CA87", "O73"],
 			references: [
 				{
@@ -22662,7 +23370,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "mask",
 			syntax: "<mask-layer>#",
-			relevance: 59,
+			relevance: 61,
 			browsers: ["E120", "FF53", "FFA53", "S15.4", "SM15.4", "C120", "CA120", "O106"],
 			references: [
 				{
@@ -22814,7 +23522,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "mask-composite",
 			syntax: "<compositing-operator>#",
-			relevance: 54,
+			relevance: 57,
 			browsers: ["E120", "FF53", "FFA53", "S15.4", "SM15.4", "C120", "CA120", "O106"],
 			references: [
 				{
@@ -22841,7 +23549,7 @@ export const cssData: CSSDataV1 = {
 			name: "math-depth",
 			syntax: "auto-add | add(<integer>) | <integer>",
 			relevance: 50,
-			browsers: ["E109", "FF117", "FFA117", "C109", "CA109", "O95"],
+			browsers: ["E109", "FF117", "FFA117", "S26.4", "SM26.4", "C109", "CA109", "O95"],
 			references: [
 				{
 					name: "MDN Reference",
@@ -22849,7 +23557,8 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			baseline: {
-				status: "false",
+				status: "low",
+				baseline_low_date: "2026-03-24",
 			},
 			description:
 				'Describe a notion of "depth" for each element of a mathematical formula, with respect to the top-level container of that formula.',
@@ -22860,21 +23569,23 @@ export const cssData: CSSDataV1 = {
 			values: [
 				{
 					name: "normal",
-					browsers: ["E109", "C109", "CA109", "O95"],
+					browsers: ["E109", "FF146", "FFA146", "S26.2", "SM26.2", "C109", "CA109", "O95"],
 					baseline: {
-						status: "false",
+						status: "low",
+						baseline_low_date: "2025-12-12",
 					},
 				},
 				{
 					name: "compact",
-					browsers: ["E109", "C109", "CA109", "O95"],
+					browsers: ["E109", "FF146", "FFA146", "S26.2", "SM26.2", "C109", "CA109", "O95"],
 					baseline: {
-						status: "false",
+						status: "low",
+						baseline_low_date: "2025-12-12",
 					},
 				},
 			],
 			relevance: 50,
-			browsers: ["E109", "Spreview", "C109", "CA109", "O95"],
+			browsers: ["E109", "FF146", "FFA146", "S26.2", "SM26.2", "C109", "CA109", "O95"],
 			references: [
 				{
 					name: "MDN Reference",
@@ -22882,7 +23593,8 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			baseline: {
-				status: "false",
+				status: "low",
+				baseline_low_date: "2025-12-12",
 			},
 			description: "Used for positioning superscript during the layout of MathML scripted elements.",
 		},
@@ -22894,16 +23606,18 @@ export const cssData: CSSDataV1 = {
 					name: "normal",
 					browsers: ["E109", "FF117", "FFA117", "S14.1", "SM14.5", "C109", "CA109", "O95"],
 					baseline: {
-						status: "low",
+						status: "high",
 						baseline_low_date: "2023-08-29",
+						baseline_high_date: "2026-02-28",
 					},
 				},
 				{
 					name: "compact",
 					browsers: ["E109", "FF117", "FFA117", "S14.1", "SM14.5", "C109", "CA109", "O95"],
 					baseline: {
-						status: "low",
+						status: "high",
 						baseline_low_date: "2023-08-29",
+						baseline_high_date: "2026-02-28",
 					},
 				},
 			],
@@ -22916,8 +23630,9 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			baseline: {
-				status: "low",
+				status: "high",
 				baseline_low_date: "2023-08-29",
+				baseline_high_date: "2026-02-28",
 			},
 			description:
 				"The math-style property indicates whether MathML equations should render with normal or compact height.",
@@ -22978,8 +23693,9 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			baseline: {
-				status: "low",
+				status: "high",
 				baseline_low_date: "2023-08-21",
+				baseline_high_date: "2026-02-21",
 			},
 			description:
 				"Defines an anchor point of the box positioned along the path. The anchor point specifies the point of the box which is to be considered as the point that is moved along the path.",
@@ -22987,7 +23703,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "offset-distance",
 			syntax: "<length-percentage>",
-			relevance: 51,
+			relevance: 53,
 			browsers: ["E79", "FF72", "FFA79", "S16", "SM16", "C55", "CA55", "O42"],
 			references: [
 				{
@@ -23077,7 +23793,7 @@ export const cssData: CSSDataV1 = {
 					},
 				},
 			],
-			relevance: 53,
+			relevance: 57,
 			browsers: ["E79", "FF66", "FFA66", "Spreview", "C56", "CA56", "O43"],
 			references: [
 				{
@@ -23136,7 +23852,7 @@ export const cssData: CSSDataV1 = {
 					},
 				},
 			],
-			relevance: 50,
+			relevance: 51,
 			browsers: ["E135", "FF69", "FFA79", "S26", "SM26", "C135", "CA135", "O120"],
 			references: [
 				{
@@ -23170,8 +23886,8 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "overflow-clip-margin",
 			syntax: "<visual-box> || <length [0,∞]>",
-			relevance: 50,
-			browsers: ["O76"],
+			relevance: 52,
+			browsers: ["FF102", "FFA102", "O76"],
 			references: [
 				{
 					name: "MDN Reference",
@@ -23281,8 +23997,8 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "overscroll-behavior",
 			syntax: "[ contain | none | auto ]{1,2}",
-			relevance: 58,
-			browsers: ["E18", "FF59", "FFA59", "S16", "SM16", "C63", "CA63", "O50"],
+			relevance: 62,
+			browsers: ["E18", "FF150", "FFA150", "C144", "CA144", "O128"],
 			references: [
 				{
 					name: "MDN Reference",
@@ -23290,9 +24006,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			baseline: {
-				status: "high",
-				baseline_low_date: "2022-09-12",
-				baseline_high_date: "2025-03-12",
+				status: "false",
 			},
 			description:
 				"The overscroll-behavior CSS property is shorthand for the overscroll-behavior-x and overscroll-behavior-y properties, which allow you to control the browser's scroll overflow behavior — what happens when the boundary of a scrolling area is reached.",
@@ -23330,7 +24044,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			relevance: 50,
-			browsers: ["E79", "FF73", "FFA79", "S16", "SM16", "C77", "CA77", "O64"],
+			browsers: ["E144", "FF150", "FFA150", "C144", "CA144", "O128"],
 			references: [
 				{
 					name: "MDN Reference",
@@ -23338,9 +24052,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			baseline: {
-				status: "high",
-				baseline_low_date: "2022-09-12",
-				baseline_high_date: "2025-03-12",
+				status: "false",
 			},
 			description:
 				"The overscroll-behavior-block CSS property sets the browser's behavior when the block direction boundary of a scrolling area is reached.",
@@ -23378,7 +24090,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			relevance: 50,
-			browsers: ["E79", "FF73", "FFA79", "S16", "SM16", "C77", "CA77", "O64"],
+			browsers: ["E144", "FF150", "FFA150", "C144", "CA144", "O128"],
 			references: [
 				{
 					name: "MDN Reference",
@@ -23386,9 +24098,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			baseline: {
-				status: "high",
-				baseline_low_date: "2022-09-12",
-				baseline_high_date: "2025-03-12",
+				status: "false",
 			},
 			description:
 				"The overscroll-behavior-inline CSS property sets the browser's behavior when the inline direction boundary of a scrolling area is reached.",
@@ -23425,8 +24135,8 @@ export const cssData: CSSDataV1 = {
 					},
 				},
 			],
-			relevance: 54,
-			browsers: ["E18", "FF59", "FFA59", "S16", "SM16", "C63", "CA63", "O50"],
+			relevance: 56,
+			browsers: ["E18", "FF150", "FFA150", "C144", "CA144", "O128"],
 			references: [
 				{
 					name: "MDN Reference",
@@ -23434,9 +24144,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			baseline: {
-				status: "high",
-				baseline_low_date: "2022-09-12",
-				baseline_high_date: "2025-03-12",
+				status: "false",
 			},
 			description:
 				"The overscroll-behavior-x CSS property is allows you to control the browser's scroll overflow behavior — what happens when the boundary of a scrolling area is reached — in the x axis direction.",
@@ -23473,8 +24181,8 @@ export const cssData: CSSDataV1 = {
 					},
 				},
 			],
-			relevance: 55,
-			browsers: ["E18", "FF59", "FFA59", "S16", "SM16", "C63", "CA63", "O50"],
+			relevance: 57,
+			browsers: ["E18", "FF150", "FFA150", "C144", "CA144", "O128"],
 			references: [
 				{
 					name: "MDN Reference",
@@ -23482,9 +24190,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			baseline: {
-				status: "high",
-				baseline_low_date: "2022-09-12",
-				baseline_high_date: "2025-03-12",
+				status: "false",
 			},
 			description:
 				"The overscroll-behavior-y CSS property is allows you to control the browser's scroll overflow behavior — what happens when the boundary of a scrolling area is reached — in the y axis direction.",
@@ -23492,7 +24198,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "padding-block",
 			syntax: "<'padding-top'>{1,2}",
-			relevance: 59,
+			relevance: 63,
 			browsers: ["E87", "FF66", "FFA66", "S14.1", "SM14.5", "C87", "CA87", "O73"],
 			references: [
 				{
@@ -23511,7 +24217,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "padding-inline",
 			syntax: "<'padding-top'>{1,2}",
-			relevance: 60,
+			relevance: 65,
 			browsers: ["E87", "FF66", "FFA66", "S14.1", "SM14.5", "C87", "CA87", "O73"],
 			references: [
 				{
@@ -23547,9 +24253,16 @@ export const cssData: CSSDataV1 = {
 				"The page CSS property is used to specify the named page, a specific type of page defined by the @page at-rule.",
 		},
 		{
+			name: "path-length",
+			syntax: "none | <length> [0,∞]",
+			relevance: 50,
+			description:
+				"The path-length CSS property specifies an author-defined total path length for SVG shapes. Path calculations, including text placement and stroke operations, are scaled relative to this length.",
+		},
+		{
 			name: "place-content",
 			syntax: "<'align-content'> <'justify-content'>?",
-			relevance: 56,
+			relevance: 59,
 			browsers: ["E79", "FF45", "FFA45", "S9", "SM9", "C59", "CA59", "O46"],
 			references: [
 				{
@@ -23568,7 +24281,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "place-items",
 			syntax: "<'align-items'> <'justify-items'>?",
-			relevance: 57,
+			relevance: 59,
 			browsers: ["E79", "FF45", "FFA45", "S11", "SM11", "C59", "CA59", "O46"],
 			references: [
 				{
@@ -23587,7 +24300,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "place-self",
 			syntax: "<'align-self'> <'justify-self'>?",
-			relevance: 51,
+			relevance: 52,
 			browsers: ["E79", "FF45", "FFA45", "S11", "SM11", "C59", "CA59", "O46"],
 			references: [
 				{
@@ -23605,9 +24318,9 @@ export const cssData: CSSDataV1 = {
 		},
 		{
 			name: "position-anchor",
-			syntax: "auto | <anchor-name>",
-			relevance: 50,
-			browsers: ["E125", "FFpreview", "S26", "SM26", "C125", "CA125", "O111"],
+			syntax: "normal | auto | none | <anchor-name> | match-parent",
+			relevance: 52,
+			browsers: ["FF151", "FFA151", "O128"],
 			references: [
 				{
 					name: "MDN Reference",
@@ -23624,7 +24337,7 @@ export const cssData: CSSDataV1 = {
 			name: "position-area",
 			syntax: "none | <position-area>",
 			relevance: 50,
-			browsers: ["E129", "FFpreview", "S26", "SM26", "C129", "CA129", "O115"],
+			browsers: ["E129", "FF147", "FFA147", "S26", "SM26", "C129", "CA129", "O115"],
 			references: [
 				{
 					name: "MDN Reference",
@@ -23632,7 +24345,8 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			baseline: {
-				status: "false",
+				status: "low",
+				baseline_low_date: "2026-01-13",
 			},
 			description:
 				"The position-area CSS property enables an anchor-positioned element to be positioned relative to the edges of its associated anchor element by placing the positioned element on one or more tiles of an implicit 3x3 grid, where the anchoring element is the center cell.",
@@ -23641,7 +24355,7 @@ export const cssData: CSSDataV1 = {
 			name: "position-try",
 			syntax: "<'position-try-order'>? <'position-try-fallbacks'>",
 			relevance: 50,
-			browsers: ["E125", "FFpreview", "S26", "SM26", "C125", "CA125", "O111"],
+			browsers: ["E125", "FF147", "FFA147", "S26", "SM26", "C125", "CA125", "O111"],
 			references: [
 				{
 					name: "MDN Reference",
@@ -23649,7 +24363,8 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			baseline: {
-				status: "false",
+				status: "low",
+				baseline_low_date: "2026-01-13",
 			},
 			description:
 				"This shorthand sets both position-try-options and position-try-order. If <'position-try-order'> is omitted, it’s set to the property’s initial value.",
@@ -23658,7 +24373,7 @@ export const cssData: CSSDataV1 = {
 			name: "position-try-fallbacks",
 			syntax: "none | [ [<dashed-ident> || <try-tactic>] | <'position-area'> ]#",
 			relevance: 50,
-			browsers: ["E128", "FFpreview", "S26", "SM26", "C128", "CA128", "O114"],
+			browsers: ["E128", "FF147", "FFA147", "S26", "SM26", "C128", "CA128", "O114"],
 			references: [
 				{
 					name: "MDN Reference",
@@ -23666,7 +24381,8 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			baseline: {
-				status: "false",
+				status: "low",
+				baseline_low_date: "2026-01-13",
 			},
 			description:
 				"The position-try-fallbacks CSS property enables you to specify a list of one or more alternative position try fallback options for anchor-positioned elements to be placed relative to their associated anchor elements. When the element would otherwise overflow its inset-modified containing block, the browser will try placing the positioned element in these different fallback positions, in the order provided, until it finds a value that stops it from overflowing its container or the viewport.",
@@ -23675,7 +24391,7 @@ export const cssData: CSSDataV1 = {
 			name: "position-try-order",
 			syntax: "normal | <try-size>",
 			relevance: 50,
-			browsers: ["E125", "S26", "SM26", "C125", "CA125", "O111"],
+			browsers: ["E125", "FF148", "FFA148", "S26", "SM26", "C125", "CA125", "O111"],
 			references: [
 				{
 					name: "MDN Reference",
@@ -23683,16 +24399,16 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			baseline: {
-				status: "false",
+				status: "low",
+				baseline_low_date: "2026-02-24",
 			},
 			description: "This property specifies the order in which the position options list will be tried.",
 		},
 		{
 			name: "position-visibility",
-			status: "experimental",
 			syntax: "always | [ anchors-valid || anchors-visible || no-overflow ]",
 			relevance: 50,
-			browsers: ["E125", "FFpreview", "C125", "CA125", "O111"],
+			browsers: ["E125", "FF147", "FFA147", "S26.2", "SM26.2", "C125", "CA125", "O111"],
 			references: [
 				{
 					name: "MDN Reference",
@@ -23700,7 +24416,8 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			baseline: {
-				status: "false",
+				status: "low",
+				baseline_low_date: "2026-01-13",
 			},
 			description:
 				"There are times when an element’s anchors are not appropriate for positioning the element with, and it would be better to simply not display the element at all. position-visibility provides several conditions where this could be the case.",
@@ -23744,7 +24461,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "r",
 			syntax: "<length> | <percentage>",
-			relevance: 52,
+			relevance: 55,
 			browsers: ["E79", "FF69", "FFA79", "S9", "SM9", "C43", "CA43", "O30"],
 			references: [
 				{
@@ -23761,9 +24478,93 @@ export const cssData: CSSDataV1 = {
 				"The r CSS property defines the radius of a circle. It can only be used with the SVG circle element. If present, it overrides the circle's r attribute.",
 		},
 		{
+			name: "reading-flow",
+			syntax: "normal | source-order | flex-visual | flex-flow | grid-rows | grid-columns | grid-order",
+			values: [
+				{
+					name: "normal",
+					browsers: ["E137", "C137", "CA137", "O121"],
+					baseline: {
+						status: "false",
+					},
+				},
+				{
+					name: "source-order",
+					browsers: ["E137", "C137", "CA137", "O121"],
+					baseline: {
+						status: "false",
+					},
+				},
+				{
+					name: "flex-visual",
+					browsers: ["E137", "C137", "CA137", "O121"],
+					baseline: {
+						status: "false",
+					},
+				},
+				{
+					name: "flex-flow",
+					browsers: ["E137", "C137", "CA137", "O121"],
+					baseline: {
+						status: "false",
+					},
+				},
+				{
+					name: "grid-rows",
+					browsers: ["E137", "C137", "CA137", "O121"],
+					baseline: {
+						status: "false",
+					},
+				},
+				{
+					name: "grid-columns",
+					browsers: ["E137", "C137", "CA137", "O121"],
+					baseline: {
+						status: "false",
+					},
+				},
+				{
+					name: "grid-order",
+					browsers: ["E137", "C137", "CA137", "O121"],
+					baseline: {
+						status: "false",
+					},
+				},
+			],
+			relevance: 50,
+			browsers: ["E137", "C137", "CA137", "O121"],
+			references: [
+				{
+					name: "MDN Reference",
+					url: "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/reading-flow",
+				},
+			],
+			baseline: {
+				status: "false",
+			},
+			description: "Enables modifying the reading order of child elements of a block, flex, or grid layout.",
+		},
+		{
+			name: "reading-order",
+			syntax: "<integer>",
+			relevance: 50,
+			browsers: ["E137", "C137", "CA137", "O121"],
+			references: [
+				{
+					name: "MDN Reference",
+					url: "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/reading-order",
+				},
+			],
+			baseline: {
+				status: "false",
+			},
+			description:
+				"Enables changing the order in which a child of a reading flow container is read relative to its element siblings.",
+		},
+		{
 			name: "rotate",
 			syntax: "none | <angle> | [ x | y | z | <number>{3} ] && <angle>",
-			relevance: 54,
+			relevance: 59,
 			browsers: ["E104", "FF72", "FFA79", "S14.1", "SM14.5", "C104", "CA104", "O90"],
 			references: [
 				{
@@ -23782,7 +24583,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "row-gap",
 			syntax: "normal | <length-percentage>",
-			relevance: 62,
+			relevance: 67,
 			browsers: ["E16", "FF52", "FFA52", "S10.1", "SM10.3", "C47", "CA47", "O34"],
 			references: [
 				{
@@ -23818,7 +24619,7 @@ export const cssData: CSSDataV1 = {
 		},
 		{
 			name: "rx",
-			syntax: "<length> | <percentage>",
+			syntax: "<length-percentage> | auto",
 			relevance: 50,
 			browsers: ["E79", "FF69", "FFA79", "S17.4", "SM17.4", "C43", "CA43", "O30"],
 			references: [
@@ -23836,7 +24637,7 @@ export const cssData: CSSDataV1 = {
 		},
 		{
 			name: "ry",
-			syntax: "<length> | <percentage>",
+			syntax: "<length-percentage> | auto",
 			relevance: 50,
 			browsers: ["E79", "FF69", "FFA79", "S17.4", "SM17.4", "C43", "CA43", "O30"],
 			references: [
@@ -23855,7 +24656,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "scale",
 			syntax: "none | [ <number> | <percentage> ]{1,3}",
-			relevance: 55,
+			relevance: 59,
 			browsers: ["E104", "FF72", "FFA79", "S14.1", "SM14.5", "C104", "CA104", "O90"],
 			references: [
 				{
@@ -23870,6 +24671,20 @@ export const cssData: CSSDataV1 = {
 			},
 			description:
 				"The scale CSS property allows you to specify scale transforms individually and independently of the transform property. This maps better to typical user interface usage, and saves having to remember the exact order of transform functions to specify in the transform value.",
+		},
+		{
+			name: "scroll-axis-lock",
+			syntax: "auto | none",
+			values: [
+				{
+					name: "auto",
+				},
+				{
+					name: "none",
+				},
+			],
+			relevance: 50,
+			description: "",
 		},
 		{
 			name: "scroll-initial-target",
@@ -23893,10 +24708,16 @@ export const cssData: CSSDataV1 = {
 			],
 			relevance: 50,
 			browsers: ["E133", "C133", "CA133", "O118"],
+			references: [
+				{
+					name: "MDN Reference",
+					url: "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-initial-target",
+				},
+			],
 			baseline: {
 				status: "false",
 			},
-			description: "",
+			description: "Specifies the initial scroll target when navigation begins on a page.",
 		},
 		{
 			name: "scroll-margin",
@@ -23977,7 +24798,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "scroll-margin-bottom",
 			syntax: "<length>",
-			relevance: 50,
+			relevance: 52,
 			browsers: ["E79", "FF68", "FFA68", "S14.1", "SM14.5", "C69", "CA69", "O56"],
 			references: [
 				{
@@ -24091,7 +24912,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "scroll-margin-top",
 			syntax: "<length>",
-			relevance: 52,
+			relevance: 53,
 			browsers: ["E79", "FF68", "FFA68", "S14.1", "SM14.5", "C69", "CA69", "O56"],
 			references: [
 				{
@@ -24108,9 +24929,48 @@ export const cssData: CSSDataV1 = {
 				"The scroll-margin-top property defines the top margin of the scroll snap area that is used for snapping this box to the snapport. The scroll snap area is determined by taking the transformed border box, finding its rectangular bounding box (axis-aligned in the scroll container’s coordinate space), then adding the specified outsets.",
 		},
 		{
+			name: "scroll-marker-group",
+			syntax: "none | before | after",
+			values: [
+				{
+					name: "none",
+					browsers: ["E135", "C135", "CA135", "O120"],
+					baseline: {
+						status: "false",
+					},
+				},
+				{
+					name: "before",
+					browsers: ["E135", "C135", "CA135", "O120"],
+					baseline: {
+						status: "false",
+					},
+				},
+				{
+					name: "after",
+					browsers: ["E135", "C135", "CA135", "O120"],
+					baseline: {
+						status: "false",
+					},
+				},
+			],
+			relevance: 50,
+			browsers: ["E135", "C135", "CA135", "O120"],
+			references: [
+				{
+					name: "MDN Reference",
+					url: "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-marker-group",
+				},
+			],
+			baseline: {
+				status: "false",
+			},
+			description: "Controls whether a scroll container element has a ::scroll-marker-group pseudo-element generated.",
+		},
+		{
 			name: "scroll-padding",
 			syntax: "[ auto | <length-percentage> ]{1,4}",
-			relevance: 53,
+			relevance: 54,
 			browsers: ["E79", "FF68", "FFA68", "S14.1", "SM14.5", "C69", "CA69", "O56"],
 			references: [
 				{
@@ -24148,7 +25008,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "scroll-padding-block-end",
 			syntax: "auto | <length-percentage>",
-			relevance: 50,
+			relevance: 51,
 			browsers: ["E79", "FF68", "FFA68", "S15", "SM15", "C69", "CA69", "O56"],
 			references: [
 				{
@@ -24186,7 +25046,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "scroll-padding-bottom",
 			syntax: "auto | <length-percentage>",
-			relevance: 50,
+			relevance: 51,
 			browsers: ["E79", "FF68", "FFA68", "S14.1", "SM14.5", "C69", "CA69", "O56"],
 			references: [
 				{
@@ -24205,7 +25065,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "scroll-padding-inline",
 			syntax: "[ auto | <length-percentage> ]{1,2}",
-			relevance: 50,
+			relevance: 53,
 			browsers: ["E79", "FF68", "FFA68", "S15", "SM15", "C69", "CA69", "O56"],
 			references: [
 				{
@@ -24300,7 +25160,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "scroll-padding-top",
 			syntax: "auto | <length-percentage>",
-			relevance: 51,
+			relevance: 53,
 			browsers: ["E79", "FF68", "FFA68", "S14.1", "SM14.5", "C69", "CA69", "O56"],
 			references: [
 				{
@@ -24319,7 +25179,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "scroll-snap-align",
 			syntax: "[ none | start | end | center ]{1,2}",
-			relevance: 55,
+			relevance: 59,
 			browsers: ["E79", "FF68", "FFA68", "S11", "SM11", "C69", "CA69", "O56"],
 			references: [
 				{
@@ -24413,9 +25273,41 @@ export const cssData: CSSDataV1 = {
 				"The scroll-snap-type-y CSS property defines how strictly snap points are enforced on the vertical axis of the scroll container in case there is one.\n\nSpecifying any precise animations or physics used to enforce those snap points is not covered by this property but instead left up to the user agent.",
 		},
 		{
+			name: "scroll-target-group",
+			syntax: "none | auto",
+			values: [
+				{
+					name: "none",
+					browsers: ["E140", "C140", "CA140", "O124"],
+					baseline: {
+						status: "false",
+					},
+				},
+				{
+					name: "auto",
+					browsers: ["E140", "C140", "CA140", "O124"],
+					baseline: {
+						status: "false",
+					},
+				},
+			],
+			relevance: 50,
+			browsers: ["E140", "C140", "CA140", "O124"],
+			references: [
+				{
+					name: "MDN Reference",
+					url: "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-target-group",
+				},
+			],
+			baseline: {
+				status: "false",
+			},
+			description: "Specifies whether an element is a scroll marker group container.",
+		},
+		{
 			name: "scroll-timeline",
 			syntax: "[ <'scroll-timeline-name'> <'scroll-timeline-axis'>? ]#",
-			relevance: 50,
+			relevance: 51,
 			browsers: ["E115", "S26", "SM26", "C115", "CA115", "O101"],
 			references: [
 				{
@@ -24464,8 +25356,8 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "scrollbar-color",
 			syntax: "auto | <color>{2}",
-			relevance: 57,
-			browsers: ["E121", "FF64", "FFA64", "C121", "CA121", "O107"],
+			relevance: 62,
+			browsers: ["E121", "FF64", "FFA64", "S26.2", "SM26.2", "C121", "CA121", "O107"],
 			references: [
 				{
 					name: "MDN Reference",
@@ -24473,14 +25365,15 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			baseline: {
-				status: "false",
+				status: "low",
+				baseline_low_date: "2025-12-12",
 			},
 			description: "The scrollbar-color CSS property sets the color of the scrollbar track and thumb.",
 		},
 		{
 			name: "scrollbar-gutter",
 			syntax: "auto | stable && both-edges?",
-			relevance: 55,
+			relevance: 60,
 			browsers: ["E94", "FF97", "FFA97", "S18.2", "SM18.2", "C94", "CA94", "O80"],
 			references: [
 				{
@@ -24524,7 +25417,7 @@ export const cssData: CSSDataV1 = {
 					},
 				},
 			],
-			relevance: 69,
+			relevance: 71,
 			browsers: ["E121", "FF64", "FFA64", "S18.2", "SM18.2", "C121", "CA121", "O107"],
 			references: [
 				{
@@ -24566,7 +25459,7 @@ export const cssData: CSSDataV1 = {
 			baseline: {
 				status: "false",
 			},
-			description: "",
+			description: "Specifies the color of the stroke (outline) for SVG elements or text.",
 		},
 		{
 			name: "text-autospace",
@@ -24583,7 +25476,7 @@ export const cssData: CSSDataV1 = {
 				status: "low",
 				baseline_low_date: "2025-11-11",
 			},
-			description: "",
+			description: "Specifies the space applied between Chinese/Japanese/Korean (CJK) and non-CJK characters.",
 		},
 		{
 			name: "text-box",
@@ -24686,10 +25579,26 @@ export const cssData: CSSDataV1 = {
 				"The text-combine-upright CSS property specifies the combination of multiple characters into the space of a single character. If the combined text is wider than 1em, the user agent must fit the contents within 1em. The resulting composition is treated as a single upright glyph for layout and decoration. This property only has an effect in vertical writing modes.\n\nThis is used to produce an effect that is known as tate-chū-yoko (縦中横) in Japanese, or as 直書橫向 in Chinese.",
 		},
 		{
-			name: "text-decoration-skip",
-			status: "experimental",
-			syntax: "none | [ objects || [ spaces | [ leading-spaces || trailing-spaces ] ] || edges || box-decoration ]",
+			name: "text-decoration-inset",
+			syntax: "<length-percentage>{1,2} | auto",
 			relevance: 50,
+			browsers: ["FF146", "FFA146"],
+			references: [
+				{
+					name: "MDN Reference",
+					url: "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-decoration-inset",
+				},
+			],
+			baseline: {
+				status: "false",
+			},
+			description: "Controls the inset distance of text decorations from the text baseline.",
+		},
+		{
+			name: "text-decoration-skip",
+			status: "obsolete",
+			syntax: "none | [ objects || [ spaces | [ leading-spaces || trailing-spaces ] ] || edges || box-decoration ]",
+			relevance: 0,
 			browsers: ["S12.1", "SM12.2", "O44"],
 			references: [
 				{
@@ -24718,9 +25627,10 @@ export const cssData: CSSDataV1 = {
 				},
 				{
 					name: "all",
-					browsers: ["FF75", "FFA79", "S15.4", "SM15.4"],
+					browsers: ["E148", "FF75", "FFA79", "S15.4", "SM15.4", "C148", "CA148", "O132"],
 					baseline: {
-						status: "false",
+						status: "low",
+						baseline_low_date: "2026-05-07",
 					},
 				},
 				{
@@ -24733,7 +25643,7 @@ export const cssData: CSSDataV1 = {
 					},
 				},
 			],
-			relevance: 53,
+			relevance: 57,
 			browsers: ["E79", "FF70", "FFA79", "S15.4", "SM15.4", "C64", "CA64", "O50"],
 			references: [
 				{
@@ -24751,8 +25661,8 @@ export const cssData: CSSDataV1 = {
 		},
 		{
 			name: "text-decoration-thickness",
-			syntax: "auto | from-font | <length> | <percentage> ",
-			relevance: 56,
+			syntax: "auto | from-font | <length> | <percentage>",
+			relevance: 57,
 			browsers: ["E89", "FF70", "FFA79", "S12.1", "SM12.2", "C89", "CA89", "O75"],
 			references: [
 				{
@@ -24845,6 +25755,13 @@ export const cssData: CSSDataV1 = {
 				"The text-emphasis-style CSS property defines the type of emphasis used. It can also be set, and reset, using the text-emphasis shorthand.",
 		},
 		{
+			name: "text-fit",
+			syntax: "[ none | grow | shrink ] [consistent | per-line | per-line-all]? <percentage>?",
+			relevance: 50,
+			description:
+				"The text-fit CSS property scales text and other inline content to fit the inline size of its containing box, optionally constrained by minimum or maximum scaling factors.",
+		},
+		{
 			name: "text-size-adjust",
 			status: "experimental",
 			syntax: "none | auto | <percentage>",
@@ -24912,8 +25829,8 @@ export const cssData: CSSDataV1 = {
 		},
 		{
 			name: "text-underline-offset",
-			syntax: "auto | <length> | <percentage> ",
-			relevance: 57,
+			syntax: "auto | <length> | <percentage>",
+			relevance: 61,
 			browsers: ["E87", "FF70", "FFA79", "S12.1", "SM12.2", "C87", "CA87", "O73"],
 			references: [
 				{
@@ -24932,7 +25849,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "text-wrap",
 			syntax: "<'text-wrap-mode'> || <'text-wrap-style'>",
-			relevance: 60,
+			relevance: 63,
 			browsers: ["E114", "FF121", "FFA121", "S17.4", "SM17.4", "C114", "CA114", "O100"],
 			references: [
 				{
@@ -25036,7 +25953,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "timeline-scope",
 			syntax: "none | <dashed-ident>#",
-			relevance: 50,
+			relevance: 53,
 			browsers: ["E116", "S26", "SM26", "C116", "CA116", "O102"],
 			references: [
 				{
@@ -25048,6 +25965,103 @@ export const cssData: CSSDataV1 = {
 				status: "false",
 			},
 			description: "The timeline-scope CSS property modifies the scope of a named animation timeline.",
+		},
+		{
+			name: "timeline-trigger",
+			syntax:
+				"none | [ <'timeline-trigger-name'> <'timeline-trigger-source'> <'timeline-trigger-activation-range'> [ '/' <'timeline-trigger-active-range'> ]? ]#",
+			relevance: 50,
+			browsers: ["E146", "C146", "CA146", "O130"],
+			baseline: {
+				status: "false",
+			},
+			description: "Specifies the condition that triggers the start of a scroll-driven animation.",
+		},
+		{
+			name: "timeline-trigger-activation-range",
+			syntax: "[ <'timeline-trigger-activation-range-start'> <'timeline-trigger-activation-range-end'>? ]#",
+			relevance: 50,
+			browsers: ["E146", "C146", "CA146", "O130"],
+			baseline: {
+				status: "false",
+			},
+			description:
+				"The timeline-trigger-activation-range CSS property is a shorthand for setting the start and end of a scroll-triggered animation trigger's activation range.",
+		},
+		{
+			name: "timeline-trigger-activation-range-end",
+			syntax: "[ normal | <length-percentage> | <timeline-range-name> <length-percentage>? ]#",
+			relevance: 50,
+			browsers: ["E146", "C146", "CA146", "O130"],
+			baseline: {
+				status: "false",
+			},
+			description:
+				"The timeline-trigger-activation-range-end CSS property sets the end of a scroll-triggered animation trigger's activation range.",
+		},
+		{
+			name: "timeline-trigger-activation-range-start",
+			syntax: "[ normal | <length-percentage> | <timeline-range-name> <length-percentage>? ]#",
+			relevance: 50,
+			browsers: ["E146", "C146", "CA146", "O130"],
+			baseline: {
+				status: "false",
+			},
+			description:
+				"The timeline-trigger-activation-range-start CSS property sets the start of a scroll-triggered animation trigger's activation range.",
+		},
+		{
+			name: "timeline-trigger-active-range",
+			syntax: "[ <'timeline-trigger-active-range-start'> <'timeline-trigger-active-range-end'>? ]#",
+			relevance: 50,
+			browsers: ["E146", "C146", "CA146", "O130"],
+			baseline: {
+				status: "false",
+			},
+			description:
+				"The timeline-trigger-active-range CSS property is a shorthand for setting the start and end of a scroll-triggered animation trigger's active range.",
+		},
+		{
+			name: "timeline-trigger-active-range-end",
+			syntax: "[ auto | normal | <length-percentage> | <timeline-range-name> <length-percentage>? ]#",
+			relevance: 50,
+			browsers: ["E146", "C146", "CA146", "O130"],
+			baseline: {
+				status: "false",
+			},
+			description:
+				"The timeline-trigger-active-range-end CSS property sets the end of a scroll-triggered animation trigger's active range.",
+		},
+		{
+			name: "timeline-trigger-active-range-start",
+			syntax: "[ auto | normal | <length-percentage> | <timeline-range-name> <length-percentage>? ]#",
+			relevance: 50,
+			browsers: ["E146", "C146", "CA146", "O130"],
+			baseline: {
+				status: "false",
+			},
+			description:
+				"The timeline-trigger-active-range-start CSS property sets the start of a scroll-triggered animation trigger's active range.",
+		},
+		{
+			name: "timeline-trigger-name",
+			syntax: "none | <dashed-ident>#",
+			relevance: 50,
+			browsers: ["E146", "C146", "CA146", "O130"],
+			baseline: {
+				status: "false",
+			},
+			description: "Names a scroll-driven animation trigger for reference and reuse.",
+		},
+		{
+			name: "timeline-trigger-source",
+			syntax: "<single-animation-timeline>#",
+			relevance: 50,
+			browsers: ["E146", "C146", "CA146", "O130"],
+			baseline: {
+				status: "false",
+			},
+			description: "Specifies the source element whose scroll position drives a scroll-driven animation.",
 		},
 		{
 			name: "transform-box",
@@ -25065,8 +26079,9 @@ export const cssData: CSSDataV1 = {
 					name: "border-box",
 					browsers: ["E118", "FF55", "FFA55", "S11", "SM11", "C118", "CA118", "O104"],
 					baseline: {
-						status: "low",
+						status: "high",
 						baseline_low_date: "2023-10-13",
+						baseline_high_date: "2026-04-13",
 					},
 				},
 				{
@@ -25096,7 +26111,7 @@ export const cssData: CSSDataV1 = {
 					},
 				},
 			],
-			relevance: 51,
+			relevance: 52,
 			browsers: ["E79", "FF55", "FFA55", "S11", "SM11", "C64", "CA64", "O51"],
 			references: [
 				{
@@ -25115,7 +26130,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "transition-behavior",
 			syntax: "<transition-behavior-value>#",
-			relevance: 50,
+			relevance: 51,
 			browsers: ["E117", "FF129", "FFA129", "S17.4", "SM17.4", "C117", "CA117", "O103"],
 			references: [
 				{
@@ -25133,7 +26148,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "translate",
 			syntax: "none | <length-percentage> [ <length-percentage> <length>? ]?",
-			relevance: 53,
+			relevance: 59,
 			browsers: ["E104", "FF72", "FFA79", "S14.1", "SM14.5", "C104", "CA104", "O90"],
 			references: [
 				{
@@ -25148,6 +26163,16 @@ export const cssData: CSSDataV1 = {
 			},
 			description:
 				"The translate CSS property allows you to specify translation transforms individually and independently of the transform property. This maps better to typical user interface usage, and saves having to remember the exact order of transform functions to specify in the transform value.",
+		},
+		{
+			name: "trigger-scope",
+			syntax: "none | all | <dashed-ident>#",
+			relevance: 50,
+			browsers: ["E146", "C146", "CA146", "O130"],
+			baseline: {
+				status: "false",
+			},
+			description: "Defines the scope within which a trigger event is applicable.",
 		},
 		{
 			name: "vector-effect",
@@ -25200,7 +26225,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "view-timeline",
 			syntax: "[ <'view-timeline-name'> [ <'view-timeline-axis'> || <'view-timeline-inset'> ]? ]#",
-			relevance: 50,
+			relevance: 53,
 			browsers: ["E115", "S26", "SM26", "C115", "CA115", "O101"],
 			references: [
 				{
@@ -25286,7 +26311,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "view-transition-name",
 			syntax: "none | <custom-ident> | match-element",
-			relevance: 55,
+			relevance: 57,
 			browsers: ["E111", "FF144", "FFA144", "S18", "SM18", "C111", "CA111", "O97"],
 			references: [
 				{
@@ -25302,9 +26327,36 @@ export const cssData: CSSDataV1 = {
 				"The view-transition-name CSS property provides the selected element with a distinct identifying name (a custom-ident) and causes it to participate in a separate view transition from the root view transition — or no view transition if the none value is specified.",
 		},
 		{
+			name: "view-transition-scope",
+			syntax: "none | all",
+			values: [
+				{
+					name: "none",
+					browsers: ["E147", "C147", "CA147", "O131"],
+					baseline: {
+						status: "false",
+					},
+				},
+				{
+					name: "all",
+					browsers: ["E147", "C147", "CA147", "O131"],
+					baseline: {
+						status: "false",
+					},
+				},
+			],
+			relevance: 50,
+			browsers: ["E147", "C147", "CA147", "O131"],
+			baseline: {
+				status: "false",
+			},
+			description:
+				"The view-transition-scope CSS property limits discovery of elements with view-transition-name values to a specific element subtree when creating view transition snapshots.",
+		},
+		{
 			name: "white-space",
 			syntax: "normal | pre | pre-wrap | pre-line | <'white-space-collapse'> || <'text-wrap-mode'>",
-			relevance: 90,
+			relevance: 91,
 			browsers: ["E12", "FF1", "FFA4", "S1", "SM1", "C1", "CA18", "IE5.5", "O4"],
 			references: [
 				{
@@ -25378,9 +26430,23 @@ export const cssData: CSSDataV1 = {
 			description: "The white-space-collapse CSS property controls how white space inside an element is collapsed.",
 		},
 		{
+			name: "window-drag",
+			syntax: "none | move",
+			values: [
+				{
+					name: "none",
+				},
+				{
+					name: "move",
+				},
+			],
+			relevance: 50,
+			description: "",
+		},
+		{
 			name: "x",
 			syntax: "<length> | <percentage>",
-			relevance: 51,
+			relevance: 50,
 			browsers: ["E79", "FF69", "FFA79", "S9", "SM9", "C42", "CA42", "O29"],
 			references: [
 				{
@@ -25399,7 +26465,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "y",
 			syntax: "<length> | <percentage>",
-			relevance: 51,
+			relevance: 50,
 			browsers: ["E79", "FF69", "FFA79", "S9", "SM9", "C42", "CA42", "O29"],
 			references: [
 				{
@@ -25458,7 +26524,7 @@ export const cssData: CSSDataV1 = {
 			name: "line-gap-override",
 			atRule: "@font-face",
 			syntax: "normal | <percentage>",
-			relevance: 50,
+			relevance: 51,
 			description: "Describes the line-gap metric of a font.",
 		},
 		{
@@ -25501,9 +26567,38 @@ export const cssData: CSSDataV1 = {
 				"The marks CSS at-rule descriptor, used with the @page at-rule, adds crop and/or cross marks to the presentation of the document. Crop marks indicate where the page should be cut. Cross marks are used to align sheets.",
 		},
 		{
+			name: "page-margin-safety",
+			atRule: "@page",
+			syntax: "none | clamp | add",
+			values: [
+				{
+					name: "none",
+				},
+				{
+					name: "clamp",
+				},
+				{
+					name: "add",
+				},
+			],
+			relevance: 50,
+			description: "",
+		},
+		{
 			name: "page-orientation",
 			atRule: "@page",
-			syntax: "upright | rotate-left | rotate-right ",
+			syntax: "upright | rotate-left | rotate-right",
+			values: [
+				{
+					name: "upright",
+				},
+				{
+					name: "rotate-left",
+				},
+				{
+					name: "rotate-right",
+				},
+			],
 			relevance: 50,
 			description:
 				"The page-orientation CSS descriptor for the @page at-rule controls the rotation of a printed page. It handles the flow of content across pages when the orientation of a page is changed. This behavior differs from the size descriptor in that a user can define the direction in which to rotate the page.",
@@ -25520,7 +26615,7 @@ export const cssData: CSSDataV1 = {
 					name: "false",
 				},
 			],
-			relevance: 53,
+			relevance: 60,
 			description:
 				"Specifies the inherit flag of the custom property registration represented by the @property rule, controlling whether or not the property inherits by default.",
 		},
@@ -25528,7 +26623,7 @@ export const cssData: CSSDataV1 = {
 			name: "initial-value",
 			atRule: "@property",
 			syntax: "<declaration-value>?",
-			relevance: 52,
+			relevance: 59,
 			description:
 				"Specifies the initial value of the custom property registration represented by the @property rule, controlling the property’s initial value.",
 		},
@@ -25536,7 +26631,7 @@ export const cssData: CSSDataV1 = {
 			name: "syntax",
 			atRule: "@property",
 			syntax: "<string>",
-			relevance: 53,
+			relevance: 60,
 			description:
 				"Specifies the syntax of the custom property registration represented by the @property rule, controlling how the property’s value is parsed at computed value time.",
 		},
@@ -25552,15 +26647,15 @@ export const cssData: CSSDataV1 = {
 					name: "none",
 				},
 			],
-			relevance: 55,
-			description: "",
+			relevance: 56,
+			description: "Specifies navigation behavior for elements or page transitions.",
 		},
 		{
 			name: "types",
 			atRule: "@view-transition",
 			syntax: "none | <custom-ident>+",
 			relevance: 50,
-			description: "",
+			description: "Defines the type of content or behavioral characteristics for form controls.",
 		},
 	],
 	atDirectives: [
@@ -25590,8 +26685,9 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			baseline: {
-				status: "low",
+				status: "high",
 				baseline_low_date: "2023-09-18",
+				baseline_high_date: "2026-03-18",
 			},
 			description: "Defines a custom counter style.",
 		},
@@ -25990,9 +27086,11 @@ export const cssData: CSSDataV1 = {
 					],
 					description:
 						"The display-mode CSS media feature can be used to test whether a web app is being displayed in a normal browser tab or in some alternative way, such as a standalone app or fullscreen mode.",
-					browsers: ["E79", "FF47", "S13", "SM12.2", "C42", "CA42", "O29"],
+					browsers: ["E79", "FF47", "FFA47", "S13", "SM12.2", "C42", "CA42", "O29"],
 					baseline: {
-						status: "false",
+						status: "high",
+						baseline_low_date: "2020-01-15",
+						baseline_high_date: "2022-07-15",
 					},
 				},
 				{
@@ -26311,8 +27409,9 @@ export const cssData: CSSDataV1 = {
 						"The overflow-block CSS media feature can be used to test how the output device handles content that overflows the initial containing block along the block axis.",
 					browsers: ["E113", "FF66", "FFA66", "S17", "SM17", "C113", "CA113", "O99"],
 					baseline: {
-						status: "low",
+						status: "high",
 						baseline_low_date: "2023-09-18",
+						baseline_high_date: "2026-03-18",
 					},
 				},
 				{
@@ -26341,8 +27440,9 @@ export const cssData: CSSDataV1 = {
 						"The overflow-inline CSS media feature can be used to test how the output device handles content that overflows the initial containing block along the inline axis.",
 					browsers: ["E113", "FF66", "FFA66", "S17", "SM17", "C113", "CA113", "O99"],
 					baseline: {
-						status: "low",
+						status: "high",
 						baseline_low_date: "2023-09-18",
+						baseline_high_date: "2026-03-18",
 					},
 				},
 				{
@@ -26567,6 +27667,10 @@ export const cssData: CSSDataV1 = {
 							name: "W3C Reference",
 							url: "https://drafts.csswg.org/mediaqueries-5/#descdef-media-scan",
 						},
+						{
+							name: "MDN Reference",
+							url: "https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@media/scan",
+						},
 					],
 					type: "discrete",
 					syntax: "interlace | progressive",
@@ -26580,6 +27684,12 @@ export const cssData: CSSDataV1 = {
 					],
 					description:
 						"The scan CSS media feature is used to apply CSS styles based on the scanning process of the output device.",
+					browsers: ["E104", "FF63", "FFA63", "S16.4", "SM16.4", "C104", "CA104", "O90"],
+					baseline: {
+						status: "high",
+						baseline_low_date: "2023-03-27",
+						baseline_high_date: "2025-09-27",
+					},
 				},
 				{
 					name: "scripting",
@@ -26664,8 +27774,9 @@ export const cssData: CSSDataV1 = {
 						"The update CSS media feature can be used to test how frequently (if at all) the output device is able to modify the appearance of content once rendered.",
 					browsers: ["E113", "FF102", "FFA102", "S17", "SM17", "C113", "CA113", "O99"],
 					baseline: {
-						status: "low",
+						status: "high",
 						baseline_low_date: "2023-09-18",
+						baseline_high_date: "2026-03-18",
 					},
 				},
 				{
@@ -26925,7 +28036,7 @@ export const cssData: CSSDataV1 = {
 			name: "@position-try",
 			description:
 				"The @position-try CSS at-rule is used to define a custom position try fallback option, which can be used to define positioning and alignment for anchor-positioned elements. One or more sets of position try fallback options can be applied to the anchored element via the position-try-fallbacks property or position-try shorthand. When the positioned element is moved to a position where it starts to overflow its containing block or the viewport, the browser will select the first position try fallback option it finds that places the positioned element fully back on-screen.",
-			browsers: ["E125", "FFpreview", "S26", "SM26", "C125", "CA125", "O111"],
+			browsers: ["E125", "FF147", "FFA147", "S26", "SM26", "C125", "CA125", "O111"],
 			references: [
 				{
 					name: "MDN Reference",
@@ -26933,14 +28044,15 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			baseline: {
-				status: "false",
+				status: "low",
+				baseline_low_date: "2026-01-13",
 			},
 		},
 		{
 			name: "@scope",
 			description:
 				"The @scope CSS at-rule enables you to select elements in specific DOM subtrees, targeting elements precisely without writing overly-specific selectors that are hard to override, and without coupling your selectors too tightly to the DOM structure.",
-			browsers: ["E118", "S17.4", "SM17.4", "C118", "CA118", "O104"],
+			browsers: ["E118", "FF146", "FFA146", "S17.4", "SM17.4", "C118", "CA118", "O104"],
 			references: [
 				{
 					name: "MDN Reference",
@@ -26948,7 +28060,8 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			baseline: {
-				status: "false",
+				status: "low",
+				baseline_low_date: "2025-12-09",
 			},
 		},
 		{
@@ -27135,8 +28248,9 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			baseline: {
-				status: "low",
+				status: "high",
 				baseline_low_date: "2023-08-01",
+				baseline_high_date: "2026-02-01",
 			},
 			description:
 				"When printing double-sided documents, the page boxes on left and right pages may be different. This can be expressed through CSS pseudo-classes defined in the  page context.",
@@ -27968,16 +29082,23 @@ export const cssData: CSSDataV1 = {
 		{
 			name: ":active-view-transition-type",
 			description: "",
-			browsers: ["E125", "S18.2", "SM18.2", "C125", "CA125", "O111"],
+			browsers: ["E125", "FF147", "FFA147", "S18.2", "SM18.2", "C125", "CA125", "O111"],
+			references: [
+				{
+					name: "MDN Reference",
+					url: "https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:active-view-transition-type",
+				},
+			],
 			baseline: {
-				status: "false",
+				status: "low",
+				baseline_low_date: "2026-01-13",
 			},
 		},
 		{
 			name: ":autofill",
 			description:
 				"The :autofill CSS pseudo-class matches when an input element has its value autofilled by the browser. The class stops matching if the user edits the field.",
-			browsers: ["E110", "FF86", "FFA86", "S15", "SM15", "C110", "CA110", "O96"],
+			browsers: ["E110", "S15", "SM15", "C110", "CA110", "O96"],
 			references: [
 				{
 					name: "MDN Reference",
@@ -27985,9 +29106,7 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			baseline: {
-				status: "high",
-				baseline_low_date: "2023-02-09",
-				baseline_high_date: "2025-08-09",
+				status: "false",
 			},
 		},
 		{
@@ -27999,7 +29118,7 @@ export const cssData: CSSDataV1 = {
 			name: ":buffering",
 			description:
 				"The :buffering CSS pseudo-class selector represents an element that is playable, such as audio or video, when the playable element is buffering a media resource.",
-			browsers: ["S15.4", "SM15.4"],
+			browsers: ["FF150", "FFA150", "S15.4", "SM15.4"],
 			references: [
 				{
 					name: "MDN Reference",
@@ -28157,7 +29276,7 @@ export const cssData: CSSDataV1 = {
 			name: ":muted",
 			description:
 				"The :muted CSS pseudo-class selector represents an element that is capable of making sound, such as audio or video, but is muted (forced silent).",
-			browsers: ["S15.4", "SM15.4"],
+			browsers: ["FF150", "FFA150", "S15.4", "SM15.4"],
 			references: [
 				{
 					name: "MDN Reference",
@@ -28172,7 +29291,7 @@ export const cssData: CSSDataV1 = {
 			name: ":open",
 			description:
 				"The :open CSS pseudo-class represents an element that has open and closed states, only when it is currently in the open state.",
-			browsers: ["E133", "FF136", "FFA136", "C133", "CA133", "O118"],
+			browsers: ["E133", "FF136", "FFA136", "S26.5", "SM26.5", "C133", "CA133", "O118"],
 			references: [
 				{
 					name: "MDN Reference",
@@ -28180,14 +29299,15 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			baseline: {
-				status: "false",
+				status: "low",
+				baseline_low_date: "2026-05-11",
 			},
 		},
 		{
 			name: ":paused",
 			description:
 				"The :paused CSS pseudo-class selector is a resource state pseudo-class that will match an audio, video, or similar resource that is capable of being “played” or “paused”, when that element is “paused”.",
-			browsers: ["S15.4", "SM15.4"],
+			browsers: ["FF150", "FFA150", "S15.4", "SM15.4"],
 			references: [
 				{
 					name: "MDN Reference",
@@ -28234,7 +29354,7 @@ export const cssData: CSSDataV1 = {
 			name: ":playing",
 			description:
 				"The :playing CSS pseudo-class selector is a resource state pseudo-class that will match an audio, video, or similar resource that is capable of being “played” or “paused”, when that element is “playing”. ",
-			browsers: ["S15.4", "SM15.4"],
+			browsers: ["FF150", "FFA150", "S15.4", "SM15.4"],
 			references: [
 				{
 					name: "MDN Reference",
@@ -28265,7 +29385,7 @@ export const cssData: CSSDataV1 = {
 			name: ":seeking",
 			description:
 				"The :seeking CSS pseudo-class selector represents an element that is playable, such as audio or video, when the playable element is seeking a playback position in the media resource.",
-			browsers: ["S15.4", "SM15.4"],
+			browsers: ["FF150", "FFA150", "S15.4", "SM15.4"],
 			references: [
 				{
 					name: "MDN Reference",
@@ -28280,7 +29400,7 @@ export const cssData: CSSDataV1 = {
 			name: ":stalled",
 			description:
 				"The :stalled CSS pseudo-class selector represents an element that is playable, such as audio or video, when playback is stalled.",
-			browsers: ["S15.4", "SM15.4"],
+			browsers: ["FF150", "FFA150", "S15.4", "SM15.4"],
 			references: [
 				{
 					name: "MDN Reference",
@@ -28311,7 +29431,7 @@ export const cssData: CSSDataV1 = {
 			description:
 				"The :target-current CSS pseudo-class selects the active scroll marker — the ::scroll-marker pseudo-element of a scroll-marker-group that is currently scrolled to. This selector can be used to style the active navigation position within a scroll marker group.",
 			status: "experimental",
-			browsers: ["E135", "C135", "O120"],
+			browsers: ["E135", "C135", "CA135", "O120"],
 			references: [
 				{
 					name: "MDN Reference",
@@ -28340,8 +29460,9 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			baseline: {
-				status: "low",
+				status: "high",
 				baseline_low_date: "2023-11-02",
+				baseline_high_date: "2026-05-02",
 			},
 		},
 		{
@@ -28356,15 +29477,16 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			baseline: {
-				status: "low",
+				status: "high",
 				baseline_low_date: "2023-11-02",
+				baseline_high_date: "2026-05-02",
 			},
 		},
 		{
 			name: ":volume-locked",
 			description:
 				'The :volume-locked CSS pseudo-class selector represents an element that is capable of making sound, such as audio or video, but the audio volume of the media element is currently "locked" by the user.',
-			browsers: ["S15.4", "SM15.4"],
+			browsers: ["FF150", "FFA150", "S15.4", "SM15.4"],
 			references: [
 				{
 					name: "MDN Reference",
@@ -28397,6 +29519,12 @@ export const cssData: CSSDataV1 = {
 			description: "",
 			status: "experimental",
 			browsers: ["E83", "C83", "CA83", "O69"],
+			references: [
+				{
+					name: "MDN Reference",
+					url: "https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:xr-overlay",
+				},
+			],
 			baseline: {
 				status: "false",
 			},
@@ -29109,7 +30237,7 @@ export const cssData: CSSDataV1 = {
 		{
 			name: "::highlight",
 			description: "The ::highlight() CSS pseudo-element applies styles to a custom highlight.",
-			browsers: ["E105", "S17.2", "SM17.2", "C105", "CA105", "O91"],
+			browsers: ["E105", "FF149", "FFA149", "S17.2", "SM17.2", "C105", "CA105", "O91"],
 			references: [
 				{
 					name: "MDN Reference",
@@ -29117,7 +30245,8 @@ export const cssData: CSSDataV1 = {
 				},
 			],
 			baseline: {
-				status: "false",
+				status: "low",
+				baseline_low_date: "2026-03-24",
 			},
 		},
 		{
@@ -29156,7 +30285,7 @@ export const cssData: CSSDataV1 = {
 			name: "::picker-icon",
 			description:
 				"The ::picker-icon CSS pseudo-element targets the picker icon inside form controls that have an icon associated with them. In the case of a customizable select element, it selects the arrow icon shown on the <select> element that points down when it is closed.",
-			browsers: ["E133", "C133", "CA133", "O118"],
+			browsers: ["E133", "Spreview", "C133", "CA133", "O118"],
 			references: [
 				{
 					name: "MDN Reference",
@@ -29171,7 +30300,7 @@ export const cssData: CSSDataV1 = {
 			name: "::picker",
 			description:
 				"The ::picker() CSS pseudo-element targets the picker part of an element, for example the drop-down picker of a customizable select element.",
-			browsers: ["E135", "C135", "CA135", "O120"],
+			browsers: ["E135", "Spreview", "C135", "CA135", "O120"],
 			references: [
 				{
 					name: "MDN Reference",
@@ -29219,7 +30348,7 @@ export const cssData: CSSDataV1 = {
 			description:
 				"The ::scroll-marker-group CSS pseudo-element is generated inside a scroll container and contains any ::scroll-marker pseudo-elements generated on descendants of the scroll container.",
 			status: "experimental",
-			browsers: ["E135", "C135", "O120"],
+			browsers: ["E135", "C135", "CA135", "O120"],
 			references: [
 				{
 					name: "MDN Reference",

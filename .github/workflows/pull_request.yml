@@ -29,6 +29,10 @@ jobs:
       - name: Verify the integrity of provenance attestations and registry signatures for installed dependencies
         run: npm audit signatures
 
+      - name: Make sure we don't install extraneous dependencies
+        # this happens as part of the vscode extension package step, catch issues early
+        run: npm list --production --parseable --depth=99999 --loglevel=error
+
       - name: Run linter
         run: npm run lint
 

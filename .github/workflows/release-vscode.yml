@@ -61,7 +61,7 @@ jobs:
       - name: Publish extension
         run: |
           npm run package
-          npx vsce publish --packagePath vscode-extension/some-sass.vsix --oidc
+          npx @vscode/vsce publish --packagePath vscode-extension/some-sass.vsix --oidc
           npx ovsx publish vscode-extension/some-sass.vsix --trusted-publishing
 
       - name: Release

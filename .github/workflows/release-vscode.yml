@@ -6,6 +6,7 @@ on:
       - some-sass@*.*.*
 
 permissions:
+  id-token: write # for trusted publishing / oidc
   contents: read # for checkout
 
 jobs:
@@ -60,8 +61,8 @@ jobs:
       - name: Publish extension
         run: |
           npm run package
-          npx vsce publish --packagePath vscode-extension/some-sass.vsix -p ${{ secrets.VSCE_PAT }}
-          npx ovsx publish vscode-extension/some-sass.vsix -p ${{ secrets.OVSX_PAT }}
+          npx vsce publish --packagePath vscode-extension/some-sass.vsix --oidc
+          npx ovsx publish vscode-extension/some-sass.vsix --trusted-publishing
 
       - name: Release
         uses: softprops/action-gh-release@v3
